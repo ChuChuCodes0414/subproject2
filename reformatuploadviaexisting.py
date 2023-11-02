@@ -38,4 +38,5 @@ with open(rewriteFilePath,"a") as file:
     writer = csv.DictWriter(file,list(newDicts[0]))
     writer.writerows(newDicts)
 
+# update to https://developer.box.com/guides/uploads/chunked/with-sdks/
 updated_file = client.file(1343187301571).update_contents(rewriteFilePath)
