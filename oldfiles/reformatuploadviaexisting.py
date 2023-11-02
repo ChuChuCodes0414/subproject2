@@ -14,7 +14,6 @@ rewriteFilePath = "reformattedcsvfiles/reformatted_data.csv"
 studyName = "Hickey_Nature"
 previousFileID = 1343187301571
 newDicts = []
-#remapKeys = {'x':'x','y':'y','unique_region':'region_imaged','Cell Type':'cell_type'}
 remapKeys = {'x':'x','y':'y','region_imaged':'unique_region','cell_type':'Cell Type'}
 
 #insert code to download file here
