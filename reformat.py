@@ -78,7 +78,7 @@ def find_related_columns(data, unique_column='region_imaged'):
 
     return list(related_columns)
 
-data = pd.read_csv(f"csvfiles/{studyName}.csv", low_memory=False)
+data = pd.read_csv("csvfiles/reformat_{studyName}.csv", low_memory=False)
 related_columns = find_related_columns(data,)
 metadata_columns = ["region_imaged"] + related_columns
 metadata = data[metadata_columns].drop_duplicates()
