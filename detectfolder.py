@@ -10,7 +10,7 @@ oauth2 = OAuth2(CLIENT_ID, CLIENT_SECRET, access_token=ACCESS_TOKEN)
 client = Client(oauth2)
 
 studyName = "test1"
-items = client.folder("231736074179").get_items()
+items = client.folder("234276859011").get_items()
 prevId = None
 
 for item in items:

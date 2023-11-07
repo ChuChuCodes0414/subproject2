@@ -37,11 +37,9 @@ if not remapKeys:
     print(f"Could not find study \"{studyName}\"  in remapkeys.json!")
     exit()
 
-'''
 print(f"Downloading file with id {fileId} from box")
 with open(f"csvfiles/{studyName}.csv","wb") as file:
     client.file(fileId).download_to(file)
-'''
 
 print("Reformatting file")
 newDicts = []
@@ -71,9 +69,9 @@ if subfolder:
     prevMFileId = None
     items = client.folder(subfolder).get_items()
     for item in items:
-        if (item.type == "file" and item.name == f"csvfiles/reformat_{studyName}.csv"):
+        if (item.type == "file" and item.name == f"reformat_{studyName}.csv"):
             prevFileId = item.id
-        elif (item.type == "file" and item.name == f'csvfiles/{studyName}_metadata.csv'):
+        elif (item.type == "file" and item.name == f'{studyName}_metadata.csv'):
             prevMFileId = item.id
     if prevFileId:
         print("Existing reformatted file found, now replacing.")
@@ -84,7 +82,7 @@ if subfolder:
 else:
     print("Creating new folder for study files and uploading reformatted file")
     subfolder = client.folder('231736074179').create_subfolder(studyName)
-    new_file = client.folder(subfolder.id).upload(f"csvfiles/reformat_{studyName}.csv")
+    new_file = client.folder(subfolder).upload(f"csvfiles/reformat_{studyName}.csv")
 print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
 print("Finished!")
 
@@ -111,6 +109,6 @@ if prevMFileId:
     new_file = client.file(prevMFileId).update_contents(f"csvfiles/{studyName}_metadata.csv")
 else:
     print("Uploading metadata file")
-    new_file = client.folder(subfolder.id).upload(f"csvfiles/{studyName}_metadata.csv")
+    new_file = client.folder(subfolder).upload(f"csvfiles/{studyName}_metadata.csv")
 print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
 print("Finished!")
