@@ -90,20 +90,20 @@ print("Finished!")
 
 #extracting metadata
 print("Extracting metadata")
-def find_related_columns(data, unique_column='region_imaged'):
+def find_related_columns(data, unique_column=remapKeys['region_imaged']):
     related_columns = set(data.columns)
     related_columns.remove(unique_column)  
     grouped = data.groupby(unique_column)
-    for group in grouped:
+    for name, group in grouped:
         for column in related_columns.copy():  
-            if len(group[column].unique()) > 2:
+            if len(group[column].unique()) > 1:
                 related_columns.remove(column)
 
     return list(related_columns)
 
-data = pd.read_csv("csvfiles/reformat_{studyName}.csv", low_memory=False)
+data = pd.read_csv(f'csvfiles/{studyName}.csv', low_memory=False)
 related_columns = find_related_columns(data,)
-metadata_columns = ["region_imaged"] + related_columns
+metadata_columns = [remapKeys['region_imaged']] + related_columns
 metadata = data[metadata_columns].drop_duplicates()
 metadata.to_csv(f'csvfiles/{studyName}_metadata.csv', index=False)
 if prevMFileId:
