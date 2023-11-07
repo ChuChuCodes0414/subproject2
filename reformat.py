@@ -54,14 +54,14 @@ with open(f"csvfiles/{studyName}.csv",mode = 'r') as file:
         else:
             print("Could not process a line!")
 
-with open(f"csvfiles/reformat_{studyName}","w") as file:
+with open(f"csvfiles/reformat_{studyName}.csv","w") as file:
     writer = csv.DictWriter(file,list(newDicts[0]))
     writer.writeheader()
     writer.writerows(newDicts)
 
 print("Uploading reformatted file")
 subfolder = client.folder('231736074179').create_subfolder(studyName)
-new_file = client.folder(subfolder.id).upload(f"csvfiles/{studyName}.csv")
+new_file = client.folder(subfolder.id).upload(f"csvfiles/reformat_{studyName}.csv")
 print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
 print("Finished!")
 
@@ -78,11 +78,11 @@ def find_related_columns(data, unique_column='region_imaged'):
 
     return list(related_columns)
 
-data = pd.read_csv("csvfiles/{studyName}.csv", low_memory=False)
+data = pd.read_csv(f"csvfiles/{studyName}.csv", low_memory=False)
 related_columns = find_related_columns(data,)
 metadata_columns = ["region_imaged"] + related_columns
 metadata = data[metadata_columns].drop_duplicates()
-metadata.to_csv('csvfiles/{studyName}_metadata.csv', index=False)
+metadata.to_csv(f'csvfiles/{studyName}_metadata.csv', index=False)
 print("Uploading metadata file")
 new_file = client.folder(subfolder.id).upload(f"csvfiles/{studyName}_metadata.csv")
 print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
