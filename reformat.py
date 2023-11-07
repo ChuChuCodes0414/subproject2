@@ -59,9 +59,32 @@ with open(f"csvfiles/reformat_{studyName}.csv","w") as file:
     writer.writeheader()
     writer.writerows(newDicts)
 
-print("Uploading reformatted file")
-subfolder = client.folder('231736074179').create_subfolder(studyName)
-new_file = client.folder(subfolder.id).upload(f"csvfiles/reformat_{studyName}.csv")
+print("Searching for existing files")
+items = client.folder("231736074179").get_items()
+subfolder = None
+for item in items:
+    if (item.type == "folder" and item.name == studyName):
+        subfolder = item.id
+if subfolder:
+    print("Folder with study name already exists, searching for reformatted file and metadata file.")
+    prevFileId = None
+    prevMFileId = None
+    items = client.folder(subfolder).get_items()
+    for item in items:
+        if (item.type == "file" and item.name == f"csvfiles/reformat_{studyName}.csv"):
+            prevFileId = item.id
+        elif (item.type == "file" and item.name == f'csvfiles/{studyName}_metadata.csv'):
+            prevMFileId = item.id
+    if prevFileId:
+        print("Existing reformatted file found, now replacing.")
+        new_file = client.file(prevFileId).update_contents(f"csvfiles/reformat_{studyName}.csv")
+    else:
+        print("Reformatted file not found in existing folder, uploading new file")
+        new_file = client.folder(subfolder).upload(f"csvfiles/reformat_{studyName}.csv")
+else:
+    print("Creating new folder for study files and uploading reformatted file")
+    subfolder = client.folder('231736074179').create_subfolder(studyName)
+    new_file = client.folder(subfolder.id).upload(f"csvfiles/reformat_{studyName}.csv")
 print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
 print("Finished!")
 
@@ -83,7 +106,11 @@ related_columns = find_related_columns(data,)
 metadata_columns = ["region_imaged"] + related_columns
 metadata = data[metadata_columns].drop_duplicates()
 metadata.to_csv(f'csvfiles/{studyName}_metadata.csv', index=False)
-print("Uploading metadata file")
-new_file = client.folder(subfolder.id).upload(f"csvfiles/{studyName}_metadata.csv")
+if prevMFileId:
+    print("Replacing old metadata file")
+    new_file = client.file(prevMFileId).update_contents(f"csvfiles/{studyName}_metadata.csv")
+else:
+    print("Uploading metadata file")
+    new_file = client.folder(subfolder.id).upload(f"csvfiles/{studyName}_metadata.csv")
 print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
 print("Finished!")
