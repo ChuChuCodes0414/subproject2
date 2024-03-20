@@ -33,27 +33,66 @@ for study in keys:
                 if (item.type == "folder" and item.name == study):
                     folderId = item.id
             if folderId:
-                folderinfo = client.folder(folder_id=folderId).get()
-                print(f"Folder '{folderinfo.name}' has {folderinfo.item_collection['total_count']} items in it")
-                studyitems = client.folder(folderId).get_items()
-                studylist = []
-                count = 0
-                for i in studyitems:
-                    print(f"{count}: {i.type.capitalize()} | {i.id} | {i.name}")
-                    count += 1
-                    studylist.append([i.id,i.name])
-                print("All files in study folder listed above.")
-                fileindex = input("File to process [index]: ")
-                if fileindex.isnumeric():
-                    fileindex = int(fileindex)
-                    filedata = studylist[fileindex]
-                    fileId = filedata[0]
-                    filename = filedata[1]
+                selectedfiles = []
 
+                while True:
+                    folderinfo = client.folder(folderId).get()
+                    print(f"Folder '{folderinfo.name}' has {folderinfo.item_collection['total_count']} items in it")
+                    
+                    studyitems = client.folder(folderId).get_items()
+
+                    studylist = []
+                    count = 0
+                    for i in studyitems:
+                        print(f"{count}: {i.type.capitalize()} | {i.id} | {i.name}")
+                        count += 1
+                        studylist.append(i)
+                    print("All files in study folder listed above.")
+                    fileindex = input("Select file to process [index|u|p|d|q]: ")
+                    if fileindex.isnumeric():
+                        if studylist[int(fileindex)].type == "folder":
+                            folderId = studylist[int(fileindex)].id
+                            continue
+                        else:
+                            if studylist[int(fileindex)].id in selectedfiles:
+                                selectedfiles.remove(studylist[int(fileindex)].id)
+                                print(f"Removed {studylist[int(fileindex)].name} with id {studylist[int(fileindex)].id} from processing list.")
+                            else:
+                                selectedfiles.append(studylist[int(fileindex)].id)
+                                print(f"Added {studylist[int(fileindex)].name} with id {studylist[int(fileindex)].id} to processing list.")
+                    else:
+                        if fileindex.lower() == "u":
+                            folderId = folderinfo.parent.id
+                        elif fileindex.lower() == "d":
+                            break
+                        elif fileindex.lower() == "p":
+                            print(selectedfiles)
+                        else:
+                            skip = True
+                            break
+                if skip:
+                    continue
+
+                if len(selectedfiles) < 1:
+                    print("Since no files were selected, skipping this study.")
+                    continue
+
+                print(f"Beginning to process with {len(selectedfiles)} files.")
+                newDicts = []
+                remapKeys = keys[study]
+
+                choice = input(f"Does each file have a column for unique region {remapKeys['region_imaged']} or should each file be considered a region? [col|file|q]: ")
+
+                if choice.lower() == "q":
+                    continue
+
+                for fileid in selectedfiles:
+                    filedata = client.file(fileid).get()
+                    filename = filedata.name
                     if filename.endswith(".xlsx"):
-                        print(f"Downloading file with id {fileId} from box as XLXS")
+                        print(f"Downloading file with id {fileid} from box as XLXS")
                         with open(f"csvfiles/{study}.xlsx","wb") as file:
-                            client.file(fileId).download_to(file)
+                            client.file(fileid).download_to(file)
                         
                         sheets = pd.ExelFile(f"csvfiles/{study}.xlsx").sheet_names
                         count = 0
@@ -70,71 +109,87 @@ for study in keys:
                         else:
                             skip = True
                     else:
-                        print(f"Downloading file with id {fileId} from box")
+                        print(f"Downloading file with id {fileid} from box")
                         with open(f"csvfiles/{study}.csv","wb") as file:
-                            client.file(fileId).download_to(file)
+                            client.file(fileid).download_to(file)
                     
-                    if skip:
-                        continue
-
-                    remapKeys = keys[study]
                     print("Reformatting file")
-                    newDicts = []
-                    with open(f"csvfiles/{study}.csv",mode = 'r') as file:
-                        csvDict = csv.DictReader(file)
+                    
+                    if choice.lower() == "file":
+                        with open(f"csvfiles/{study}.csv",mode = 'r') as file:
+                            csvDict = csv.DictReader(file)
 
-                        for lines in csvDict:
-                            if all(key == False or key in lines for key in list(remapKeys.values())):
-                                newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + lines[remapKeys['region_imaged']],'cell_type':lines[remapKeys['cell_type']]})
-                            else:
-                                print(f"Error Processing Line: {lines}")
-                                print(f"Using the following remap keys: {list(remapKeys.values())}")
-                                confirm = input("Try to process the next line? [y|n]: ")
-                                if confirm.lower() == "y":
-                                    continue
+                            for lines in csvDict:
+                                if all(key == "processed" or key == "region_imaged" or remapKeys[key] in lines for key in list(remapKeys.keys())):
+                                    newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + filedata.name[:filename.rfind('.')],'cell_type':lines[remapKeys['cell_type']]})
                                 else:
-                                    skip = True
-                                    break
-
-                    if skip: 
-                        continue
-
-                    with open(f"csvfiles/{study}_reformat.csv","w") as file:
-                        writer = csv.DictWriter(file,list(newDicts[0]))
-                        writer.writeheader()
-                        writer.writerows(newDicts)
-
-                    print("Searching for existing files")
-                    items = client.folder("231736074179").get_items()
-                    subfolder = None
-                    prevMFileId = None
-                    for item in items:
-                        if (item.type == "folder" and item.name == study):
-                            subfolder = item.id
-                    if subfolder:
-                        print("Folder with study name already exists, searching for reformatted file and metadata file.")
-                        prevFileId = None
-                        items = client.folder(subfolder).get_items()
-                        for item in items:
-                            if (item.type == "file" and item.name == f"{study}_reformat.csv"):
-                                prevFileId = item.id
-                            elif (item.type == "file" and item.name == f'{study}_metadata.csv'):
-                                prevMFileId = item.id
-                        if prevFileId:
-                            print("Existing reformatted file found, now replacing.")
-                            new_file = client.file(prevFileId).update_contents(f"csvfiles/{study}_reformat.csv")
-                        else:
-                            print("Reformatted file not found in existing folder, uploading new file")
-                            new_file = client.folder(subfolder).upload(f"csvfiles/{study}_reformat.csv")
+                                    print(f"Error Processing Line: {lines}")
+                                    print(f"Using the following remap keys: {list(remapKeys.values())}")
+                                    confirm = input("Try to process the next line? [y|n]: ")
+                                    if confirm.lower() == "y":
+                                        continue
+                                    else:
+                                        skip = True
+                                        break
                     else:
-                        print("Creating new folder for study files and uploading reformatted file")
-                        subfolder = client.folder('231736074179').create_subfolder(study).id
+                        with open(f"csvfiles/{study}.csv",mode = 'r') as file:
+                            csvDict = csv.DictReader(file)
+
+                            for lines in csvDict:
+                                if all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())):
+                                    newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + lines[remapKeys['region_imaged']],'cell_type':lines[remapKeys['cell_type']]})
+                                else:
+                                    print(f"Error Processing Line: {lines}")
+                                    print(f"Using the following remap keys: {list(remapKeys.values())}")
+                                    confirm = input("Try to process the next line? [y|n]: ")
+                                    if confirm.lower() == "y":
+                                        continue
+                                    else:
+                                        skip = True
+                                        break
+
+                if skip: 
+                    continue
+
+                with open(f"csvfiles/{study}_reformat.csv","w") as file:
+                    writer = csv.DictWriter(file,list(newDicts[0]))
+                    writer.writeheader()
+                    writer.writerows(newDicts)
+
+                print("Searching for existing files")
+                items = client.folder("231736074179").get_items()
+                subfolder = None
+                prevMFileId = None
+                for item in items:
+                    if (item.type == "folder" and item.name == study):
+                        subfolder = item.id
+                if subfolder:
+                    print("Folder with study name already exists, searching for reformatted file and metadata file.")
+                    prevFileId = None
+                    items = client.folder(subfolder).get_items()
+                    for item in items:
+                        if (item.type == "file" and item.name == f"{study}_reformat.csv"):
+                            prevFileId = item.id
+                        elif (item.type == "file" and item.name == f'{study}_metadata.csv'):
+                            prevMFileId = item.id
+                    if prevFileId:
+                        print("Existing reformatted file found, now replacing.")
+                        new_file = client.file(prevFileId).update_contents(f"csvfiles/{study}_reformat.csv")
+                    else:
+                        print("Reformatted file not found in existing folder, uploading new file")
                         new_file = client.folder(subfolder).upload(f"csvfiles/{study}_reformat.csv")
-                    print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
+                else:
+                    print("Creating new folder for study files and uploading reformatted file")
+                    subfolder = client.folder('231736074179').create_subfolder(study).id
+                    new_file = client.folder(subfolder).upload(f"csvfiles/{study}_reformat.csv")
+                print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
 
-                    print("Finished!")
+                print("Finished!")
 
-                    #extracting metadata
+                #extracting metadata
+                if choice.lower() == "file":
+                    print("Not processing metadata due to region files")
+                else:
                     print("Extracting metadata")
                     def find_related_columns(data, unique_column=remapKeys['region_imaged']):
                         related_columns = set(data.columns)
@@ -161,15 +216,13 @@ for study in keys:
                     print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
 
 
-                    remapKeys['processed'] = True
-                    keys[study] = remapKeys
+                remapKeys['processed'] = True
+                keys[study] = remapKeys
 
-                    with open("remapkeys.json",mode = 'w') as file:
-                        json.dump(keys,file)
+                with open("remapkeys.json",mode = 'w') as file:
+                    json.dump(keys,file)
 
-                    print("Finished!")
-                else:
-                    continue
+                print("Finished!")
             else:
                 print("Could not find a folder with that study name. Try using the manual script for this study.")
         elif next.lower() == 'n':

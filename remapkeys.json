@@ -116,7 +116,7 @@
         "y": "Y_cent",
         "region_imaged": "separated by File",
         "cell_type": "Annotation",
-        "processed": false
+        "processed": true
     },
     "2024_Muhammad_NatureCommunications_03": {
         "x": "X_cent",
@@ -159,5 +159,12 @@
         "region_imaged": "Point",
         "cell_type": "lineage",
         "processed": true
+    },
+    "2023_Hickey_Nature_01": {
+        "x": "x",
+        "y": "y",
+        "region_imaged": "unique_region",
+        "cell_type": "Cell Type",
+        "processed": false
     }
 }
