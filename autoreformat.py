@@ -19,6 +19,9 @@ client = Client(oauth2)
 with open("remapkeys.json",mode = 'r') as file:
     keys = json.load(file)
 
+with open("celltypes.json",mode = 'r') as file:
+    cellremap = json.load(file)
+
 for study in keys:
     if keys[study]['processed'] == False:
         print(f"{study} to be processed:\n{keys[study]}")
@@ -35,6 +38,7 @@ for study in keys:
             if folderId:
                 selectedfiles = []
 
+                # TODO cache items per folder in dictionary to decrease frequency of API calls
                 while True:
                     folderinfo = client.folder(folderId).get()
                     print(f"Folder '{folderinfo.name}' has {folderinfo.item_collection['total_count']} items in it")
@@ -114,15 +118,18 @@ for study in keys:
                             client.file(fileid).download_to(file)
                     
                     print("Reformatting file")
-                    
-                    if choice.lower() == "file":
-                        with open(f"csvfiles/{study}.csv",mode = 'r') as file:
-                            csvDict = csv.DictReader(file)
+                    # TODO code to remap cell types goes here
+                    with open(f"csvfiles/{study}.csv",mode = 'r') as file:
+                        csvDict = csv.DictReader(file)
 
-                            for lines in csvDict:
-                                if all(key == "processed" or key == "region_imaged" or remapKeys[key] in lines for key in list(remapKeys.keys())):
-                                    newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + filedata.name[:filename.rfind('.')],'cell_type':lines[remapKeys['cell_type']]})
+                        for lines in csvDict:
+                            if all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())) and lines[remapKeys['cell_type']] in cellremap:
+                                if choice.lower() == "file":
+                                    newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + filedata.name[:filename.rfind('.')],'cell_type':cellremap[lines[remapKeys['cell_type']]]})
                                 else:
+                                    newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + lines[remapKeys['region_imaged']],'cell_type':cellremap[lines[remapKeys['cell_type']]]})
+                            else:
+                                if not all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())):
                                     print(f"Error Processing Line: {lines}")
                                     print(f"Using the following remap keys: {list(remapKeys.values())}")
                                     confirm = input("Try to process the next line? [y|n]: ")
@@ -131,16 +138,9 @@ for study in keys:
                                     else:
                                         skip = True
                                         break
-                    else:
-                        with open(f"csvfiles/{study}.csv",mode = 'r') as file:
-                            csvDict = csv.DictReader(file)
-
-                            for lines in csvDict:
-                                if all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())):
-                                    newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + lines[remapKeys['region_imaged']],'cell_type':lines[remapKeys['cell_type']]})
                                 else:
                                     print(f"Error Processing Line: {lines}")
-                                    print(f"Using the following remap keys: {list(remapKeys.values())}")
+                                    print(f"Cell type '{lines[remapKeys['cell_type']]}' was not found in remapping dictionary.")
                                     confirm = input("Try to process the next line? [y|n]: ")
                                     if confirm.lower() == "y":
                                         continue
