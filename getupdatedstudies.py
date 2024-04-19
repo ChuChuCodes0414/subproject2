@@ -31,6 +31,7 @@ with open("remapkeys.json","w") as outfile:
     json.dump(current_keys,outfile)
 
 print(f"Added {added} new study remappings.")
+print(f"Current Total: {len(current_keys)}")
 
 # found in env file
 CLIENT_ID = os.getenv('CLIENT_ID')
@@ -46,9 +47,11 @@ items = [x.name for x in items]
 with open("remapkeys.json",mode = 'r') as file:
     data = json.load(file)
 
+total_processed = 0
 for study in data:
     if study in items:
         data[study]['processed'] = True
+        total_processed += 1
     else:
         data[study]['processed'] = False
 
@@ -56,3 +59,4 @@ with open("remapkeys.json",mode = 'w') as file:
     json.dump(data,file)
 
 print("Marked processed studies.")
+print(f"Total processed: {total_processed}")

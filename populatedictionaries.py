@@ -18,7 +18,8 @@ celltypemap = worksheet.get_all_records(expected_headers=["Cell Types","Renamed 
 
 mappings = {}
 for pair in celltypemap:
-    mappings[pair['Cell Types']] = pair['Renamed Cell Types']
+    if len(str(pair['Renamed Cell Types'])) > 0 and len(str(pair['Cell Types'])) > 0:
+        mappings[str(pair['Cell Types']).strip()] = str(pair['Renamed Cell Types']).strip()
 
 with open("celltypes.json","w") as outfile:
     json.dump(mappings,outfile)
