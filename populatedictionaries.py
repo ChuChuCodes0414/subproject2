@@ -24,4 +24,4 @@ for pair in celltypemap:
 with open("celltypes.json","w") as outfile:
     json.dump(mappings,outfile)
 
-print(f"Populated {len(celltypemap)} cell mappings")
+print(f"Populated {len(mappings)} cell mappings")

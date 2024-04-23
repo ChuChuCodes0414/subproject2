@@ -138,8 +138,14 @@ def process_study(study):
 
                 for lines in csvDict:
                     if choice.lower() == "file":
-                        if all(key == "processed" or key == "region_imaged" or remapKeys[key] in lines for key in list(remapKeys.keys())) and lines[remapKeys['cell_type']].strip() in cellremap:
-                            newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + filedata.name[:filename.rfind('.')],'cell_type':cellremap[lines[remapKeys['cell_type']].strip()]})
+                        if isinstance(lines[remapKeys['cell_type']], float):
+                            lines[remapKeys['cell_type']] = "Undefined"
+                        elif not isinstance(lines[remapKeys['cell_type']], str):
+                            lines[remapKeys['cell_type']] = str(lines[remapKeys['cell_type']])
+                        elif lines[remapKeys['cell_type']] == "NA":
+                            lines[remapKeys['cell_type']] = "Undefined"
+                        if all(key == "processed" or key == "region_imaged" or remapKeys[key] in lines for key in list(remapKeys.keys())) and (lines[remapKeys['cell_type']].strip() in cellremap or lines[remapKeys['cell_type']].strip() in cellremap.values()):
+                            newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + filedata.name[:filename.rfind('.')],'cell_type':cellremap[lines[remapKeys['cell_type']].strip()] if lines[remapKeys['cell_type']].strip() in cellremap else lines[remapKeys['cell_type']].strip()})
                         else:
                             if not all(key == "processed" or key == "region_imaged" or remapKeys[key] in lines for key in list(remapKeys.keys())):
                                 print(f"Error Processing Line: {lines}")
@@ -156,12 +162,12 @@ def process_study(study):
                                 if confirm.lower() == "y":
                                     continue
                                 else:
-                                    print([x for x in list(record[remapKeys['cell_type']].unique()) if x not in cellremap])
+                                    print([x for x in list(record[remapKeys['cell_type']].unique()) if not isinstance(x,float) and x.strip() not in cellremap and x.strip() not in cellremap.values()])
                                     print("The following cell types above are missing, please edit the dictionary to include these!")
                                 return
                     else:
-                        if all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())) and lines[remapKeys['cell_type']] in cellremap:
-                            newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + lines[remapKeys['region_imaged']],'cell_type':cellremap[lines[remapKeys['cell_type']]]})
+                        if all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())) and (lines[remapKeys['cell_type']].strip() in cellremap or lines[remapKeys['cell_type']].strip() in cellremap.values()):
+                            newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + lines[remapKeys['region_imaged']],'cell_type':cellremap[lines[remapKeys['cell_type']].strip()] if lines[remapKeys['cell_type']].strip() in cellremap else lines[remapKeys['cell_type']].strip()})
                         else:
                             if not all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())):
                                 print(f"Error Processing Line: {lines}")
@@ -178,7 +184,7 @@ def process_study(study):
                                 if confirm.lower() == "y":
                                     continue
                                 else:
-                                    print([x for x in list(record[remapKeys['cell_type']].unique()) if x not in cellremap])
+                                    print([x for x in list(record[remapKeys['cell_type']].unique()) if not isinstance(x,float) and x.strip() not in cellremap and x.strip() not in cellremap.values()])
                                     print("The following cell types above are missing, please edit the dictionary to include these!")
                                     return
 

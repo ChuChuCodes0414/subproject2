@@ -1,0 +1,23 @@
+{
+    "1": "Epithelial Tumor",
+    "2": "Ki67+ Epithelial Tumor",
+    "3": "PDL1+ Epithelial Tumor",
+    "4": "Endothelial",
+    "5": "Fibroblast",
+    "6": "Undefined",
+    "7": "CD163+ Macrophage",
+    "8": "B",
+    "9": "Double-negative Lymphocyte",
+    "10": "T Helper",
+    "11": "CD4+/CD68+ Macrophage",
+    "12": "Double-positive Lymphocyte",
+    "13": "Regulatory T (Tregs)",
+    "14": "PD1+ T Helper",
+    "15": "CD45+/CD45RO+ Lymphocyte",
+    "16": "CD68+ Macrophage",
+    "17": "PDL1+ Macrophage",
+    "18": "CD68+/CD163+ Macrophage",
+    "19": "T Cytotoxic",
+    "20": "PD1+ T Cytotoxic",
+    "21": "PDL1+ Lymphocyte"
+}
