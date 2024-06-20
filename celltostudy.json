@@ -1,0 +1,2157 @@
+{
+    "B cells": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2023_Lin_Cell",
+        "2024_Hu_ScienceMethods",
+        "2022_Kim_NatureMethods_02"
+    ],
+    "CD4+ T cells": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD8+ T cells": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CLA+ leukocytes": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "DCs, CD11c+": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "epithelium": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "IDO+ stromal cells": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "Langerhans cells": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "lymphatics": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "macrophages (M1=M2)": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "macrophages (M1>M2)": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "macrophages (M2>M1)": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "mast cells": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "nerves": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "neutrophils": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "plasma cells": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "stroma": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods",
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "Tregs": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "tumor cells": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "tumor cells, intraepithelial": [
+        "2021_Phillips_NatureCommunications_01"
+    ],
+    "vasculature": [
+        "2021_Phillips_NatureCommunications_01",
+        "2020_Schurch_Cell_01",
+        "2022_Shekarian_ScienceAdvances",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "Epithelial": [
+        "2021_Gouin_NatureCommunications_01"
+    ],
+    "Immune (general)": [
+        "2022_Zhang_NatureMethods"
+    ],
+    "Unknown": [
+        "2022_Zhang_NatureMethods"
+    ],
+    "Endothelial": [
+        "2021_Gouin_NatureCommunications_01",
+        "2023_Cords_NatureCommunications",
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "Fibroblast": [
+        "2022_Zhang_NatureMethods",
+        "2022_Liu_LI",
+        "2021_Hartmann_NatureBiotechnology_01",
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD3+ T cell": [
+        "2022_Zhang_NatureMethods"
+    ],
+    "Treg": [
+        "2022_Zhang_NatureMethods",
+        "2022_McCaffrey_Nature",
+        "2018_Keren_Cell",
+        "2024_Muhammad_NatureCommunications_01",
+        "2023_Greenbaum_Nature_01",
+        "2024_Roider_NatureCellBiology",
+        "2023_Lin_Cell",
+        "2022_Moldoveanu_ScienceImmunology_01",
+        "2024_Monkman_JTranslMed_01",
+        "2024_Xu_ScienceAdvances_01",
+        "2024_Radtke_CancerCell_01"
+    ],
+    "cDC": [
+        "2022_Zhang_NatureMethods"
+    ],
+    "CD8+T cell": [
+        "2022_Zhang_NatureMethods"
+    ],
+    "NK cell": [
+        "2022_Zhang_NatureMethods",
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Neutrophil ": [
+        "2022_Zhang_NatureMethods"
+    ],
+    "NaN": [
+        "2022_Zhang_NatureMethods",
+        "2023_Lin_Cell",
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Myeloid": [
+        "2022_Zhang_NatureMethods",
+        "2023_Weeratunga_NatureCommunications_01",
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "pDC": [
+        "2022_Zhang_NatureMethods",
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "B cell": [
+        "2022_Zhang_NatureMethods",
+        "2021_Burlingame_PubMed",
+        "2024_Strasser_Unpublished_01",
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04",
+        "2020_Jackson_Nature_01"
+    ],
+    "CD4+T cell": [
+        "2022_Zhang_NatureMethods"
+    ],
+    "granulocytes": [
+        "2020_Schurch_Cell_01",
+        "2022_Shekarian_ScienceAdvances",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD4+ T cells CD45RO+": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD68+CD163+ macrophages": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "adipocytes": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "dirt": [
+        "2020_Schurch_Cell_01",
+        "2022_Shekarian_ScienceAdvances",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD11c+ DCs": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD11b+CD68+ macrophages": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "smooth muscle": [
+        "2020_Schurch_Cell_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hu_ScienceMethods"
+    ],
+    "undefined": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "tumor cells / immune cells": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "immune cells / vasculature": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "immune cells": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "NK cells": [
+        "2020_Schurch_Cell_01",
+        "2021_Kennedy-Darling_EJoI",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD68+ macrophages GzmB+": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD68+ macrophages": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD11b+ monocytes": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD4+ T cells GATA3+": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD163+ macrophages": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "CD3+ T cells": [
+        "2020_Schurch_Cell_01",
+        "2024_Hu_ScienceMethods"
+    ],
+    "endothelial": [
+        "2022_McCaffrey_Nature",
+        "2023_Nanostring_website_02"
+    ],
+    "CD16_CD14_Mono": [
+        "2022_McCaffrey_Nature"
+    ],
+    "CD8_T": [
+        "2022_McCaffrey_Nature",
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "CD4_T": [
+        "2022_McCaffrey_Nature",
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "imm_other": [
+        "2022_McCaffrey_Nature"
+    ],
+    "CD14_Mono": [
+        "2022_McCaffrey_Nature"
+    ],
+    "neutrophil": [
+        "2022_McCaffrey_Nature"
+    ],
+    "fibroblast": [
+        "2022_McCaffrey_Nature"
+    ],
+    "B_cell": [
+        "2022_McCaffrey_Nature",
+        "2022_Liu_LI"
+    ],
+    "CD68_Mac": [
+        "2022_McCaffrey_Nature"
+    ],
+    "CD206_Mac": [
+        "2022_McCaffrey_Nature"
+    ],
+    "CD11c_DC/Mono": [
+        "2022_McCaffrey_Nature"
+    ],
+    "CD11b/c_CD206_Mac/Mono": [
+        "2022_McCaffrey_Nature"
+    ],
+    "mast": [
+        "2022_McCaffrey_Nature"
+    ],
+    "CD163_Mac": [
+        "2022_McCaffrey_Nature"
+    ],
+    "gdT_cell": [
+        "2022_McCaffrey_Nature"
+    ],
+    "epithelial": [
+        "2022_McCaffrey_Nature"
+    ],
+    "CD209_DC": [
+        "2022_McCaffrey_Nature"
+    ],
+    "TUMOR_LUMINAL": [
+        "2022_Risom_Cell"
+    ],
+    "TUMOR_EMT": [
+        "2022_Risom_Cell"
+    ],
+    "TUMOR_ECADCK": [
+        "2022_Risom_Cell"
+    ],
+    "TUMOR_CK5": [
+        "2022_Risom_Cell"
+    ],
+    "ENDO": [
+        "2022_Risom_Cell"
+    ],
+    "OTHER": [
+        "2022_Risom_Cell"
+    ],
+    "NORMFIBRO": [
+        "2022_Risom_Cell"
+    ],
+    "NEUT": [
+        "2022_Risom_Cell"
+    ],
+    "MYOFIBRO": [
+        "2022_Risom_Cell"
+    ],
+    "MYOEP": [
+        "2022_Risom_Cell"
+    ],
+    "MONODC": [
+        "2022_Risom_Cell"
+    ],
+    "MONO": [
+        "2022_Risom_Cell"
+    ],
+    "MAST": [
+        "2022_Risom_Cell"
+    ],
+    "MACS": [
+        "2022_Risom_Cell"
+    ],
+    "FIBRO_VIMonly": [
+        "2022_Risom_Cell"
+    ],
+    "CD8T": [
+        "2021_Gouin_NatureCommunications_01"
+    ],
+    "CD4T": [
+        "2021_Gouin_NatureCommunications_01"
+    ],
+    "CAF": [
+        "2022_Risom_Cell",
+        "2023_Cords_NatureCommunications"
+    ],
+    "BCELL": [
+        "2022_Risom_Cell"
+    ],
+    "APC": [
+        "2022_Risom_Cell"
+    ],
+    "TCELL": [
+        "2022_Risom_Cell"
+    ],
+    "IMMUNEOTHER": [
+        "2022_Risom_Cell"
+    ],
+    "DC": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03",
+        "2023_Greenbaum_Nature_01",
+        "2023_Hickey_Nature_01",
+        "2024_Roider_NatureCellBiology"
+    ],
+    "Keratin_pos_tumor": [
+        "2018_Keren_Cell"
+    ],
+    "CD3T": [
+        "2018_Keren_Cell"
+    ],
+    "B": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03",
+        "2023_Hickey_Nature_01",
+        "2024_Roider_NatureCellBiology",
+        "2022_Moldoveanu_ScienceImmunology_01",
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "DC_Mono": [
+        "2018_Keren_Cell"
+    ],
+    "Unidentified": [
+        "2018_Keren_Cell",
+        "2023_Weeratunga_NatureCommunications_01"
+    ],
+    "Macrophages": [
+        "2018_Keren_Cell",
+        "2021_Kennedy-Darling_EJoI",
+        "2022_Kim_NatureMethods_01",
+        "2022_Kim_NatureMethods_02",
+        "2024_Monkman_JTranslMed_01",
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "Other_immune": [
+        "2018_Keren_Cell"
+    ],
+    "Mono_Neu": [
+        "2018_Keren_Cell"
+    ],
+    "Mesenchymal_like": [
+        "2018_Keren_Cell"
+    ],
+    "Neutrophils": [
+        "2023_Mayer_ScienceAdvances",
+        "2022_Kim_NatureMethods_02"
+    ],
+    "NK": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03",
+        "2023_Hickey_Nature_01",
+        "2024_Roider_NatureCellBiology",
+        "2024_Radtke_CancerCell_01"
+    ],
+    "Tumor": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03"
+    ],
+    "Macrophage": [
+        "2022_Liu_LI",
+        "2020_Jackson_Nature_01",
+        "2023_Nanostring_website_01",
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "T_cell": [
+        "2022_Liu_LI"
+    ],
+    "NK_cell": [
+        "2022_Liu_LI"
+    ],
+    "Vim_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "PanCK_cell": [
+        "2021_Ferrian_CRM_01"
+    ],
+    "CD31_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD4_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD68_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD45_other": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "Other": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03",
+        "2023_Lin_Cell"
+    ],
+    "SMA_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD3_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD14_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD209_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD20_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "Mast_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD8_cell": [
+        "2021_Ferrian_CRM_01",
+        "2021_Ferrian_CRM_02"
+    ],
+    "CD56_cell": [
+        "2021_Ferrian_CRM_01"
+    ],
+    "NaKATPase_cell": [
+        "2021_Ferrian_CRM_02"
+    ],
+    "Imm_other": [
+        "2021_Hartmann_NatureBiotechnology_01"
+    ],
+    "Tcell_CD4": [
+        "2021_Hartmann_NatureBiotechnology_01"
+    ],
+    "Myeloid_CD68": [
+        "2021_Hartmann_NatureBiotechnology_01"
+    ],
+    "Tcell_CD8": [
+        "2021_Hartmann_NatureBiotechnology_01"
+    ],
+    "Myeloid_CD11c": [
+        "2021_Hartmann_NatureBiotechnology_01"
+    ],
+    "B cells - (CD19/CD22/CD40)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "T-Helper cells (CD4)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Blood vessels near ECM": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "ECM near CD3+ cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "B cells (CD19)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Granulocytes": [
+        "2023_Mayer_ScienceAdvances",
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Plasma cells (CD38)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Macrophages near ECM": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Proliferating B cells (CD19/Ki67)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Tetraspanin positive cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "T-Killer cells (CD8)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "ECM near CD45+ cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Proliferating CD45+ cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Epithelial cells": [
+        "2021_Kennedy-Darling_EJoI",
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Stromal cells near CD45+ cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Epithelial cells near CD45+ cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Activated T-Helper cells (CD278/CD4)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "FDCs": [
+        "2021_Kennedy-Darling_EJoI",
+        "2023_Hickey_CellReports_01"
+    ],
+    "DCs (CD123)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Lymphatic vasculature": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Plasma cells (CD38/CD31)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "B cells (CD19/IgM)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Blood vessels": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Granulocytes near ECM": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "T Follicular Helper cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Stromal cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "CD4/CD8 -/- T cells": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "DCs (CD123 near tetraspanins)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "Vimentin positive cells (CD45-)": [
+        "2021_Kennedy-Darling_EJoI"
+    ],
+    "tumor": [
+        "2022_Shekarian_ScienceAdvances",
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "tumor_EGFR": [
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "m2_macrophages": [
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "unknown": [
+        "2022_Shekarian_ScienceAdvances",
+        "2023_Nanostring_website_02"
+    ],
+    "microglia": [
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "m2_like_microglia": [
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "m1_macrophages": [
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "proliferating_tumor": [
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "lymphocytes": [
+        "2022_Shekarian_ScienceAdvances"
+    ],
+    "CK+/H3K27me3+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "ER+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "Lamin+/Vimentin+ stromal": [
+        "2021_Burlingame_PubMed"
+    ],
+    "ColI+ stromal": [
+        "2021_Burlingame_PubMed"
+    ],
+    "T cell/macrophage": [
+        "2021_Burlingame_PubMed"
+    ],
+    "proliferating": [
+        "2021_Burlingame_PubMed"
+    ],
+    "Vimentin+ endothelial": [
+        "2021_Burlingame_PubMed"
+    ],
+    "T cell": [
+        "2021_Burlingame_PubMed",
+        "2020_Jackson_Nature_01"
+    ],
+    "Ecad+/CK low": [
+        "2021_Burlingame_PubMed"
+    ],
+    "apoptotic": [
+        "2021_Burlingame_PubMed"
+    ],
+    "PDPN+/aSMA+ stromal": [
+        "2021_Burlingame_PubMed"
+    ],
+    "HER2 low": [
+        "2021_Burlingame_PubMed"
+    ],
+    "Ecad+/CK+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "ER+/PgR+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "epithelial low": [
+        "2021_Burlingame_PubMed"
+    ],
+    "CK5+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "HER2+/CK+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "CD44+ endothelial": [
+        "2021_Burlingame_PubMed"
+    ],
+    "HER2+/CK8+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "macrophage": [
+        "2021_Burlingame_PubMed"
+    ],
+    "B cell/T cell": [
+        "2021_Burlingame_PubMed"
+    ],
+    "CK14+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "H3K4me3+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "ColI+/PDPN+ stromal": [
+        "2021_Burlingame_PubMed"
+    ],
+    "CK5+/CK14+": [
+        "2021_Burlingame_PubMed"
+    ],
+    "myoepithelial": [
+        "2021_Burlingame_PubMed"
+    ],
+    "Neutrophil": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03",
+        "2023_Hickey_Nature_01"
+    ],
+    "Stroma": [
+        "2024_Strasser_Unpublished_01",
+        "2023_Hickey_Nature_01",
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Foveloar": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Smooth Muscle": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "Epithelial Ki67+ p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Epithelial pH2AX+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Nerve": [
+        "2024_Strasser_Unpublished_01",
+        "2023_Hickey_CellReports_01",
+        "2023_Hickey_Nature_01"
+    ],
+    "Plasma": [
+        "2024_Strasser_Unpublished_01",
+        "2024_Shiao_CancerCell_01",
+        "2023_Hickey_Nature_01"
+    ],
+    "Epithelial p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Endothelial aSMAhi": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "CD4+ Treg": [
+        "2024_Strasser_Unpublished_01",
+        "2024_Hickey_Unpublished_01",
+        "2023_Hickey_CellReports_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Neuroendocrine": [
+        "2024_Strasser_Unpublished_01",
+        "2023_Hickey_Nature_01"
+    ],
+    "CD8+ T cell": [
+        "2024_Strasser_Unpublished_01",
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "M1 Macrophage": [
+        "2024_Strasser_Unpublished_01",
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hickey_Unpublished_04",
+        "2023_Hickey_Nature_01"
+    ],
+    "CD4+ T cell": [
+        "2024_Strasser_Unpublished_01",
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04",
+        "2023_Hickey_Nature_01"
+    ],
+    "Epithelial MUC1+ Ki67+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Epithelial CK7+ p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "M2 Macrophage": [
+        "2024_Strasser_Unpublished_01",
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_02",
+        "2024_Hickey_Unpublished_04",
+        "2023_Hickey_Nature_01"
+    ],
+    "Lymphatic": [
+        "2024_Strasser_Unpublished_01",
+        "2024_Muhammad_NatureCommunications_03",
+        "2023_Hickey_Nature_01"
+    ],
+    "Neck": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Goblet": [
+        "2024_Strasser_Unpublished_01",
+        "2023_Hickey_Nature_01"
+    ],
+    "Parietal": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Chief": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "CD4+ T cell PD1+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Endothelial CD36hi": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "CD8+ T cell PD1+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Epithelial CD73hi": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Squamous Annexin A1+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Squamous p63+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Squamous p63+ EGFRhi": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Foveloar Ki67+ p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Stroma CD73+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Foveloar p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Epithelial CK7+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Goblet p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Neck p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Paneth": [
+        "2024_Strasser_Unpublished_01",
+        "2023_Hickey_Nature_01"
+    ],
+    "Goblet Ki67+ p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Lymphatic CD73+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Neck Ki67+ p53+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Epithelial HLADR+": [
+        "2024_Strasser_Unpublished_01"
+    ],
+    "Nestin+ Endothelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Endothelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CD73+ Stromal cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Nerve cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Neck cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CK7+ Neck cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p53+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p63+ Squamous Epithelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Plasma cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "MUC1+ Squamous Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Ki67+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "MUC1+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CK7+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CD4+ CD8+ T cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Goblet cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "HLADRhigh cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Dendritic cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "AnnexinA1+ CD4+ T cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p63+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p63+ Ki67+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Ki67+ Immune unknown cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Ki67+ CD4+ T cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Ki67+ EGFR+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Ki67+ B cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "EGFR+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "PDPN+ Stromal cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Immune unknown cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Chief cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Smooth muscle cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Stromal cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "Foveolar cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "p53+ Intestinal Epithelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "HLADRhigh M1 Macrophage": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p63+ EGFR+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "MMP9+ Neutrophil": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "MUC2+ Foveolar cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "PDPN+ CD73+ Stromal cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "pH2AX+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "p53+ Ki67+ Intestinal Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Squamous Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p63+ p53+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Ki67+ Intestinal Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Ki67+ Foveolar cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Biglycan+ Stromal cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "HLADR+ CD8+ T cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "PD1+ CD4+ T cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "CD25+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "EGFR+ Goblet cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Neuroendocrine cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CK7+ p53+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Intestinal Epithelial cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "EGFR+ MUC1+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p53+ Foveolar cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "p53+ EGFR+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "EGFR+ Squamous Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p63+ Ki67+ EGFR+ Squamous Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "p63+ Ki67+ Squamous Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Paneth cell": [
+        "2024_Hickey_Unpublished_01",
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CK7+ EGFR+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "COX2+ cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "MUC2+ EGFR+ Foveolar cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "CK7+ Ki67+ Epithelial cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Gastric mucouse secreting cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "Parietal cell": [
+        "2024_Hickey_Unpublished_01"
+    ],
+    "MUC5AChi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "MUC5AChiMUC2hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "neuroendocrine cells": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "basal squamous epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "proliferating MUC5AChi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "p53hi pH2AXhi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "apical squamous epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "pH2AXhi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "MUC5AChiMUC6hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "Paneth cells": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "MUC1hiMUC6hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "proliferating basal squamous epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "MUC1hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "CD57hi epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "proliferating B cells": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "MUC2hiMUC6hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "MUC2hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "p53hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "MUC6hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "proliferating glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "PPhi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "PGA3hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "CK7hi glandular epithelium": [
+        "2024_Hickey_Unpublished_02"
+    ],
+    "CD73+ Stromal": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "FAP+ Fibroblast": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "CD163+ CD206+ Macrophage": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "Stromal": [
+        "2021_Gouin_NatureCommunications_01",
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "CD56+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "CD8+ T": [
+        "2023_Hickey_CellReports_01",
+        "2023_Hickey_Nature_01"
+    ],
+    "CD68+ Macrophage": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "CD4+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "GZMB+ CD8+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "TCF1/7+ CD8+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "GZMB+ PD1+ CD8+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "PD1+ CD8+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "PD1+ TCF1/7+ CD8+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "GZMB+ TCF1/7+ CD8+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "GZMB+ TCF1/7+ PD1+ CD8+ T": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "MelanA+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "SOX10/S100+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "PTEN+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "FAP+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "LDHA+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "MHCI+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "MHCI+ PDL1+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "EZH2+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "EZH2+ Ki67+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "PDL1+ CD56+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "Bcatenin+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "PDPN+ Stromal": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "LDHA+ SOX10/S100+ Tumor": [
+        "2023_Hickey_CellReports_01"
+    ],
+    "Annexin A1+ Squamous Epithelial cell": [
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CD15+ Neck cell": [
+        "2024_Hickey_Unpublished_04"
+    ],
+    "CD79a+ B cell": [
+        "2024_Hickey_Unpublished_04"
+    ],
+    "p53+ Intestinal Epithelial": [
+        "2024_Hickey_Unpublished_04"
+    ],
+    "p53+ Ki67+ Epithelial cell": [
+        "2024_Hickey_Unpublished_04"
+    ],
+    "M2": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03"
+    ],
+    "CD8": [
+        "2024_Muhammad_NatureCommunications_01",
+        "2024_Muhammad_NatureCommunications_03",
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "Cytotoxic CD8": [
+        "2024_Muhammad_NatureCommunications_01",
+        "2024_Muhammad_NatureCommunications_03"
+    ],
+    "CD4": [
+        "2024_Muhammad_NatureCommunications_01",
+        "2024_Muhammad_NatureCommunications_03",
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "Cytotoxic CD4": [
+        "2024_Muhammad_NatureCommunications_01"
+    ],
+    "M1": [
+        "2024_Muhammad_NatureCommunications_02",
+        "2024_Muhammad_NatureCommunications_03"
+    ],
+    "CD4 T": [
+        "2024_Muhammad_NatureCommunications_02"
+    ],
+    "CD4 Treg": [
+        "2024_Muhammad_NatureCommunications_02"
+    ],
+    "CD8 T": [
+        "2024_Muhammad_NatureCommunications_02"
+    ],
+    "Monocyte": [
+        "2024_Muhammad_NatureCommunications_03"
+    ],
+    "Seg Artifact": [
+        "2024_Muhammad_NatureCommunications_03"
+    ],
+    "Mast": [
+        "2024_Muhammad_NatureCommunications_03",
+        "2023_Greenbaum_Nature_01"
+    ],
+    "TReg": [
+        "2024_Muhammad_NatureCommunications_03"
+    ],
+    "Mac": [
+        "2021_Gouin_NatureCommunications_01",
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "Bcell": [
+        "2021_Gouin_NatureCommunications_01"
+    ],
+    "Epithelium": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "Mixed Stroma": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "T Cells": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "Plasma Cells": [
+        "2023_Mayer_ScienceAdvances",
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "Vessels": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "B Cells": [
+        "2023_Mayer_ScienceAdvances",
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "zDirt": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "Follicular T Cells": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "Epithelium Ki67+": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "DCs": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "Intraepithelial T Cells": [
+        "2023_Mayer_ScienceAdvances"
+    ],
+    "Mac2a": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "other": [
+        "2023_Greenbaum_Nature_01",
+        "2023_Cords_NatureCommunications"
+    ],
+    "NK1": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Fibroblasts": [
+        "2023_Greenbaum_Nature_01",
+        "2022_Kim_NatureMethods_02"
+    ],
+    "NKT": [
+        "2023_Greenbaum_Nature_01",
+        "2024_Roider_NatureCellBiology"
+    ],
+    "Myofibroblasts": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Mac1a": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "EVT1a": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Mac1b": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "EVT1b": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Mac2c": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "NK2": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "muscle": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "NK3": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "EVT2": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Mac2b": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Glandular": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "EVT1c": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Placental_Mac": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "NK4": [
+        "2023_Greenbaum_Nature_01"
+    ],
+    "Enterocyte": [
+        "2023_Hickey_Nature_01"
+    ],
+    "MUC1+ Enterocyte": [
+        "2023_Hickey_Nature_01"
+    ],
+    "TA": [
+        "2023_Hickey_Nature_01"
+    ],
+    "CD66+ Enterocyte": [
+        "2023_Hickey_Nature_01"
+    ],
+    "Smooth muscle": [
+        "2023_Hickey_Nature_01",
+        "2022_Kim_NatureMethods_01"
+    ],
+    "CD57+ Enterocyte": [
+        "2023_Hickey_Nature_01"
+    ],
+    "Cycling TA": [
+        "2023_Hickey_Nature_01"
+    ],
+    "ICC": [
+        "2023_Hickey_Nature_01"
+    ],
+    "CD7+ Immune": [
+        "2023_Hickey_Nature_01"
+    ],
+    "FDC": [
+        "2024_Roider_NatureCellBiology",
+        "2024_Radtke_CancerCell_01"
+    ],
+    "TTOX": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "Macro": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "TFH": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "Granulo": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "TPR": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "CD4TNaive": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "TTOX_exh": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "TTOXNaive": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "MC": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "PC": [
+        "2024_Roider_NatureCellBiology"
+    ],
+    "Endo-2": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "CD-2": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "Undiff.": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "Endo-3": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "Endo-1": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "CD-1": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "M1-Mac": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "Interstitial": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "Th. Limbs": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "M2-Mac": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "LYM": [
+        "2023_Canela_NatureCommunications_01"
+    ],
+    "DCIS 2": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Unlabeled": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Invasive_Tumor": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Macrophages_1": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "DCIS 1": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Myoepi_ACTA2+": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "CD8+_T_Cells": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Prolif_Invasive_Tumor": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "T_Cell_&_Tumor_Hybrid": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Mast_Cells": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "CD4+_T_Cells": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "B_Cells": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Macrophages_2": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Stromal_&_T_Cell_Hybrid": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Perivascular-Like": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "LAMP3+_DCs": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "IRF7+_DCs": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Myoepi_KRT15+": [
+        "2023_Janesick_NatureCommunications_01"
+    ],
+    "Tc cell": [
+        "2023_Lin_Cell"
+    ],
+    "Muscle/Fibroblast": [
+        "2023_Lin_Cell"
+    ],
+    "Tumor/Epi.": [
+        "2023_Lin_Cell"
+    ],
+    "Ki67+ Tumor/Epi.": [
+        "2023_Lin_Cell"
+    ],
+    "PD1+ Tc": [
+        "2023_Lin_Cell"
+    ],
+    "Macrophage(III)": [
+        "2023_Lin_Cell"
+    ],
+    "T helper": [
+        "2023_Lin_Cell"
+    ],
+    "Macrophage(I)": [
+        "2023_Lin_Cell"
+    ],
+    "Lymphocyte(III)": [
+        "2023_Lin_Cell"
+    ],
+    "Macrophage(II)": [
+        "2023_Lin_Cell"
+    ],
+    "PDL1+ Tumor/Epi.": [
+        "2023_Lin_Cell"
+    ],
+    "Macrophage(IV)": [
+        "2023_Lin_Cell"
+    ],
+    "DN Lymphocyte": [
+        "2023_Lin_Cell"
+    ],
+    "PDL1+ Macrophage": [
+        "2023_Lin_Cell"
+    ],
+    "PD1+ T helper": [
+        "2023_Lin_Cell"
+    ],
+    "DP Lymphocyte": [
+        "2023_Lin_Cell"
+    ],
+    "PDL1+ lymphocyte": [
+        "2023_Lin_Cell"
+    ],
+    "T & B cells": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Macrohage": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Vimentin hi": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Small circular": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Small elongated": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Fibronectin hi": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Large elongated": [
+        "2020_Jackson_Nature_01"
+    ],
+    "SMA hi Vimentin hi": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Hypoxic": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Apoptotic": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Proliferative": [
+        "2020_Jackson_Nature_01"
+    ],
+    "p53+ EGFR+": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Basal CK": [
+        "2020_Jackson_Nature_01"
+    ],
+    "CK7+ CK hi Ecadh hi": [
+        "2020_Jackson_Nature_01"
+    ],
+    "CK7+": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Epithelial low": [
+        "2020_Jackson_Nature_01"
+    ],
+    "CK lo HR lo": [
+        "2020_Jackson_Nature_01"
+    ],
+    "CK+ HR hi": [
+        "2020_Jackson_Nature_01"
+    ],
+    "CK+ HR+": [
+        "2020_Jackson_Nature_01"
+    ],
+    "CK+ HR lo": [
+        "2020_Jackson_Nature_01"
+    ],
+    "CK lo HR hi p53+": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Myoepithelial": [
+        "2020_Jackson_Nature_01"
+    ],
+    "Acinar.1": [
+        "2023_Nanostring_website_01"
+    ],
+    "Ductal": [
+        "2023_Nanostring_website_01"
+    ],
+    "Acinar.2": [
+        "2023_Nanostring_website_01"
+    ],
+    "Quiescent stellate": [
+        "2023_Nanostring_website_01"
+    ],
+    "Active stellate": [
+        "2023_Nanostring_website_01"
+    ],
+    "Beta cells": [
+        "2023_Nanostring_website_01"
+    ],
+    "Alpha cells": [
+        "2023_Nanostring_website_01"
+    ],
+    "Delta cells": [
+        "2023_Nanostring_website_01"
+    ],
+    "Gamma cells": [
+        "2023_Nanostring_website_01"
+    ],
+    "Epsilon cells": [
+        "2023_Nanostring_website_01"
+    ],
+    "OPC": [
+        "2023_Nanostring_website_02"
+    ],
+    "microglia.1": [
+        "2023_Nanostring_website_02"
+    ],
+    "astro.1": [
+        "2023_Nanostring_website_02"
+    ],
+    "oligodendrocyte": [
+        "2023_Nanostring_website_02"
+    ],
+    "L6": [
+        "2023_Nanostring_website_02"
+    ],
+    "Inh.3": [
+        "2023_Nanostring_website_02"
+    ],
+    "microglia.2": [
+        "2023_Nanostring_website_02"
+    ],
+    "astro.2": [
+        "2023_Nanostring_website_02"
+    ],
+    "Inh.2": [
+        "2023_Nanostring_website_02"
+    ],
+    "L4": [
+        "2023_Nanostring_website_02"
+    ],
+    "L2_3": [
+        "2023_Nanostring_website_02"
+    ],
+    "Inh.1": [
+        "2023_Nanostring_website_02"
+    ],
+    "Hep.3": [
+        "2023_Nanostring_website_03"
+    ],
+    "Hep.5": [
+        "2023_Nanostring_website_03"
+    ],
+    "Hep.4": [
+        "2023_Nanostring_website_03"
+    ],
+    "CD3+.alpha.beta.T.cells": [
+        "2023_Nanostring_website_03"
+    ],
+    "Hep.1": [
+        "2023_Nanostring_website_03"
+    ],
+    "Stellate.cells": [
+        "2023_Nanostring_website_03"
+    ],
+    "Inflammatory.macrophages": [
+        "2023_Nanostring_website_03"
+    ],
+    "Hep.6": [
+        "2023_Nanostring_website_03"
+    ],
+    "Non.inflammatory.macrophages": [
+        "2023_Nanostring_website_03"
+    ],
+    "Mature.B.cells": [
+        "2023_Nanostring_website_03"
+    ],
+    "NK.like.cells": [
+        "2023_Nanostring_website_03"
+    ],
+    "gamma.delta.T.cells.1": [
+        "2023_Nanostring_website_03"
+    ],
+    "Central.venous.LSECs": [
+        "2023_Nanostring_website_03"
+    ],
+    "Antibody.secreting.B.cells": [
+        "2023_Nanostring_website_03"
+    ],
+    "Erthyroid.cells": [
+        "2023_Nanostring_website_03"
+    ],
+    "Cholangiocytes": [
+        "2023_Nanostring_website_03"
+    ],
+    "Portal.endothelial.cells": [
+        "2023_Nanostring_website_03"
+    ],
+    "Periportal.LSECs": [
+        "2023_Nanostring_website_03"
+    ],
+    "NotDet": [
+        "2023_Nanostring_website_03"
+    ],
+    "tumor_2": [
+        "2023_Nanostring_website_03"
+    ],
+    "tumor_1": [
+        "2023_Nanostring_website_03"
+    ],
+    "Hep": [
+        "2023_Nanostring_website_03"
+    ],
+    "Structural": [
+        "2023_Weeratunga_NatureCommunications_01"
+    ],
+    "Lymphoid": [
+        "2023_Weeratunga_NatureCommunications_01"
+    ],
+    "Megakaryocytes": [
+        "2023_Weeratunga_NatureCommunications_01"
+    ],
+    "CD31": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "macro.mono": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "Th.ae": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "others": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "Tc.ae": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "melano": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "Tc.naive": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "Th.naive": [
+        "2022_Moldoveanu_ScienceImmunology_01"
+    ],
+    "Connective": [
+        "2022_Kim_NatureMethods_01"
+    ],
+    "CD8 T cells": [
+        "2022_Kim_NatureMethods_01"
+    ],
+    "Mast cells": [
+        "2022_Kim_NatureMethods_01",
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Proliferating cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Endothelial cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Monocytes": [
+        "2022_Kim_NatureMethods_02",
+        "2024_Monkman_JTranslMed_01",
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "CD8 T-cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Mesenchymal cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "CD4 T-cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Smooth muscle cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Dying cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "NK-cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Dendritic cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "Club cells": [
+        "2022_Kim_NatureMethods_02"
+    ],
+    "05 - CD4 T cells": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "01 - Tumor cells": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "02 - Stroma": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "07 - Unkown": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "03 - Macrophages": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "04 - Endothelial cells": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "06 - CD8 T cells": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "08 - Dendritic/MDSC": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "09 - T-Regs": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "10 - B cells": [
+        "2022_Kim_NatureMethods_03"
+    ],
+    "Tumour": [
+        "2024_Monkman_JTranslMed_01",
+        "2023_Cords_NatureCommunications"
+    ],
+    "HLADR Tumour": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "CD8 Cells": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "CD4 Cells": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Proliferating Tumour": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Proliferating Lymphocytes": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Unclassified": [
+        "2024_Monkman_JTranslMed_01",
+        "2024_Radtke_CancerCell_01"
+    ],
+    "Effector CD4": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "CD44 Tumour": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Lymphatics": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Lymphocytes": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Blood Vessels": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Mast Cells": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "Artifact": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "CCR7+ CD8/CD4 Cells": [
+        "2024_Monkman_JTranslMed_01"
+    ],
+    "T": [
+        "2022_Wu_CellGenom_01"
+    ],
+    "NT": [
+        "2022_Wu_CellGenom_01"
+    ],
+    "Epithelial_CDH": [
+        "2021_Gouin_NatureCommunications_01"
+    ],
+    "Other Non-Immune": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "Noise": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "Granulocyte": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "B Cell": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "CD4+ T Helper": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "CD4+ Regulatory T Cell": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "Antigen Presenting Cell": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "CD8+ T Cell": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "Neoplastic Tumor": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "\u03b1SMA+ Mesenchymal": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "Other Immune": [
+        "2022_Blise_npjPrecisionOncology_01"
+    ],
+    "Myel": [
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "DoublePosT": [
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "plasma": [
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "CD20T": [
+        "2024_Xu_ScienceAdvances_01"
+    ],
+    "Immune": [
+        "2023_Cords_NatureCommunications"
+    ],
+    "Erythroid": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "Megakaryocyte": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "B-Cells": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "CD8+ T-Cell": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "HSPC": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "Autofluorescent": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "CD4+ T-Cell": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "CD44+ Undetermined": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "VSMC": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "Undetermined": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "CD79A+ CD61+ Undetermined": [
+        "2024_Bandyopadhyay_Cell_01"
+    ],
+    "BCL2+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD1c+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "PD-1+CD4+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD20+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "cDC2": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD68+ Macrophages": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "Ki-67+CD4+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "BCL6+Ki-67+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "Endothelium": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "cDC1": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD8+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "Plasma cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD4+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "Ki-67+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD69+CD4+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "IRF4+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD163+ Macrophages": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD69+ICOS+PD-1+CD4+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "LEC": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "BCL6+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "BCL2-CD10+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "ICOS+CD4+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "BCL2+CD10+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD69+IRF4+ B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "Ki-67+CD8+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "PD-1+CD8+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "ICOS+PD-1+CD4+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "DC-SIGN+ DCs": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "CD69+CD8+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "BCL6+CD10 B-cells": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "DC-SIGN+ Macrophages": [
+        "2024_Radtke_CancerCell_01"
+    ],
+    "ICOS+CD8+ T-cells": [
+        "2024_Radtke_CancerCell_01"
+    ]
+}

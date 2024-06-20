@@ -132,7 +132,7 @@ def process_study(study):
                         client.file(fileid).download_to(file)
 
             print("Reformatting file")
-            with open(f"csvfiles/{study}.csv",mode = 'r') as file:
+            with open(f"csvfiles/{study}.csv",mode = 'r',encoding='UTF-8') as file:
                 record = pd.read_csv(f"csvfiles/{study}.csv")
                 csvDict = csv.DictReader(file)
 
@@ -188,7 +188,7 @@ def process_study(study):
                                     print("The following cell types above are missing, please edit the dictionary to include these!")
                                     return
 
-        with open(f"csvfiles/{study}_reformat.csv","w") as file:
+        with open(f"csvfiles/{study}_reformat.csv","w",encoding='UTF-8') as file:
             writer = csv.DictWriter(file,list(newDicts[0]))
             writer.writeheader()
             writer.writerows(newDicts)
