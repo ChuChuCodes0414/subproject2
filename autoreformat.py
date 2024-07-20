@@ -22,10 +22,8 @@ Dict = CaseInsensitiveDict
 with open("remapkeys.json",mode = 'r') as file:
     keys = json.load(file)
 
-with open("celltypes.json",mode = 'r') as file:
-    cellremap = json.load(file)
-    cellremap = Dict(cellremap)
-
+with open("studycelltypes.json",mode = 'r') as file:
+    studycellremap = json.load(file)
 
 def process_study(study):
     print("Checking for study in box folder...")
@@ -135,7 +133,8 @@ def process_study(study):
             with open(f"csvfiles/{study}.csv",mode = 'r',encoding='UTF-8') as file:
                 record = pd.read_csv(f"csvfiles/{study}.csv")
                 csvDict = csv.DictReader(file)
-
+                cellremap = studycellremap.get(study,{})
+                cellremap[""] = ""
                 for lines in csvDict:
                     if choice.lower() == "file":
                         if isinstance(lines[remapKeys['cell_type']], float):

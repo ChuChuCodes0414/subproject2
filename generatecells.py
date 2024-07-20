@@ -134,7 +134,7 @@ def process_study(study):
                 for cell in cells:
                     if cell in celltostudy and study not in celltostudy[cell]: 
                         celltostudy[cell].append(study)
-                    else:
+                    elif cell not in celltostudy:
                         celltostudy[cell] = [study]
 
         with open("celltostudy.json",mode = 'w') as file:
@@ -147,7 +147,7 @@ def process_study(study):
 
 while True:
     print("-------------------------------------")
-    print("1. Process unprocessed studies\n2. Process specific study by name\n3. Quit")
+    print("1. Process studies\n2. Process specific study by name\n3. Quit")
     choice = input("What do you want to do? ")
 
     if choice == "1":

@@ -50,10 +50,11 @@ with open("remapkeys.json",mode = 'r') as file:
 total_processed = 0
 for study in data:
     if study in items:
-        data[study]['processed'] = True
+        data[study]['processed'] = False
         total_processed += 1
     else:
         data[study]['processed'] = False
+        continue
 
 with open("remapkeys.json",mode = 'w') as file:
     json.dump(data,file)

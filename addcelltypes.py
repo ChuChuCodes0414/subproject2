@@ -26,11 +26,9 @@ def case_insensitive_search(query):
         return normalized_dict[query_lower]
     else:
         return []
-    
-print(case_insensitive_search("tumor cells, intraepithelial"))
 
 spreadsheet = gc.open_by_url('https://docs.google.com/spreadsheets/d/1q4vSOXDPbc32_VICww6eiOfYn8i086XsRniQjHobS1o/edit#gid=0')
-worksheet = spreadsheet.get_worksheet(0)
+worksheet = spreadsheet.get_worksheet(1)
 celltypemap = worksheet.get_all_records(expected_headers=["Cell Types","Renamed Cell Types","Studies"])
 
 count = 2
