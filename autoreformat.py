@@ -285,14 +285,14 @@ def process_metadata(study, selectedfiles):
         filedata = client.file(fileid).get()
         filename = filedata.name
         if filename.endswith(".xlsx"):
-            if replace.lower() == "y" and f"{study}_metadata.csv" in os.listdir("csvfiles"):
-                print(f"Existing file `{study}_metadata.csv` found")
+            if replace.lower() == "y" and f"{study}_unprocessed_metadata.csv" in os.listdir("csvfiles"):
+                print(f"Existing file `{study}_unprocessed_metadata.csv` found")
             else:
                 print(f"Downloading file with id {fileid} from box as XLXS")
-                with open(f"csvfiles/{study}_metadata.xlsx","wb") as file:
+                with open(f"csvfiles/{study}_unprocessed_metadata.xlsx","wb") as file:
                     client.file(fileid).download_to(file)
             
-                sheets = pd.ExcelFile(f"csvfiles/{study}_metadata.xlsx").sheet_names
+                sheets = pd.ExcelFile(f"csvfiles/{study}_unprocessed_metadata.xlsx").sheet_names
                 count = 0
                 for i in sheets:
                     print(f"{count}: {i}")
@@ -302,28 +302,34 @@ def process_metadata(study, selectedfiles):
                 sheetindex = input("Sheet to process [index]: ")
 
                 if sheetindex.isnumeric() and int(sheetindex) < len(sheets):
-                    read_file = pd.read_excel(f"csvfiles/{study}_metadata.xlsx",sheet_name = sheets[int(sheetindex)])
-                    read_file.to_csv(f"csvfiles/{study}_metadata.csv", index = None, header = True)
+                    read_file = pd.read_excel(f"csvfiles/{study}_unprocessed_metadata.xlsx",sheet_name = sheets[int(sheetindex)])
+                    read_file.to_csv(f"csvfiles/{study}_unprocessed_metadata.csv", index = None, header = True)
                 else:
                     return
         else:
-            if replace.lower() == "y" and f"{study}_metadata.csv" in os.listdir("csvfiles"):
-                print(f"Existing file `{study}_metadata.csv` found")
+            if replace.lower() == "y" and f"{study}_unprocessed_metadata.csv" in os.listdir("csvfiles"):
+                print(f"Existing file `{study}_unprocessed_metadata.csv` found")
             else:
                 print(f"Downloading file with id {fileid} from box")
-                with open(f"csvfiles/{study}_metadata.csv","wb") as file:
+                with open(f"csvfiles/{study}_unprocessed_metadata.csv","wb") as file:
                     client.file(fileid).download_to(file)
 
         print("Reformatting file")
-        with open(f"csvfiles/{study}_metadata.csv",mode = 'r',encoding='UTF-8') as file:
+        with open(f"csvfiles/{study}_unprocessed_metadata.csv",mode = 'r',encoding='UTF-8') as file:
             csvDict = csv.DictReader(file)
             for lines in csvDict:
                 if all(remapKeys[key] in lines for key in ["region_imaged"]):
-                    if lines[remapKeys["region_imaged"]].startswith(study):
-                        newDicts.append(lines)
-                    else:
-                        lines[remapKeys["region_imaged"]] = study + "_" + lines[remapKeys["region_imaged"]]
-                        newDicts.append(lines)
+                    newLines = {}
+                    for key,value in lines.items():
+                        if key == remapKeys["region_imaged"]:
+                            if value.startswith(study):
+                                newLines["region_imaged"] = value
+                            else:
+                                newLines["region_imaged"] = value.lower()
+                                newLines["region_imaged"] = study + "_" + newLines["region_imaged"]
+                        else:
+                            newLines[key.lower()] = value.lower()
+                    newDicts.append(newLines)
                 else:
                     print(f"Error Processing Line: {lines}")
                     print(f"Using the following remap keys: {list(remapKeys.values())}")
@@ -395,7 +401,7 @@ while True:
             print("Could not find a study with that name in the remapping.")
         else:
             print(f"{study} to be processed:\n{keys[study]}")
-            process_study(study)
+            process_study(study,"cell")
     elif choice == "3":
         for study in metakeys:
             if metakeys[study]['processed'] == False:
@@ -415,7 +421,7 @@ while True:
             print("Could not find a study with that name in the remapping.")
         else:
             print(f"{study} to be processed:\n{keys[study]}")
-            process_study(study)
+            process_study(study,"metadata")
     elif choice == "5":
         break
     else:
