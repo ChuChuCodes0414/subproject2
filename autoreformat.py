@@ -28,12 +28,12 @@ with open("metaremapkeys.json",mode = 'r') as file:
 with open("studycelltypes.json",mode = 'r') as file:
     studycellremap = json.load(file)
 
-def process_metadata(study):
-    pass
-
 def process_study(study, option):
     print("Checking for study in box folder...")
-    items = client.folder("231737495097").get_items()
+    if option == 'rename':
+        items = client.folder("231736074179").get_items()
+    else:
+        items = client.folder("231737495097").get_items()
     folderId = None
     for item in items:
         if (item.type == "folder" and item.name == study):
@@ -95,9 +95,56 @@ def process_study(study, option):
             process_cell_files(study,selectedfiles)
         elif option == "metadata":
             process_metadata(study,selectedfiles)
+        elif option == "rename":
+            rename_meta_region_column(study,selectedfiles)
     else:
         print("Could not find a folder with that study name. Try using the manual script for this study.")
 
+def rename_meta_region_column(study,selectedfiles):
+    print(f"Beginning to process with {len(selectedfiles)} files.")
+    newDicts = []
+    remapKeys = keys[study]
+
+    replace = input(f"If existing metadata files are found in the `csvfiles` directory, should they be used? [y|n]: ")
+
+    for fileid in selectedfiles:
+        filedata = client.file(fileid).get()
+        filename = filedata.name
+
+        if replace.lower() == "y" and f"{study}_metadata.csv" in os.listdir("csvfiles"):
+            print(f"Existing file `{study}_metadata.csv` found")
+        else:
+            print(f"Downloading file with id {fileid} from box")
+            with open(f"csvfiles/{study}_metadata.csv","wb") as file:
+                client.file(fileid).download_to(file)
+        
+        with open(f"csvfiles/{study}_metadata.csv",mode = 'r',encoding='UTF-8') as file:
+            csvDict = csv.DictReader(file)
+            for lines in csvDict:
+                if remapKeys['region_imaged'] in lines:
+                    renamed = lines.copy()
+                    renamed['region_imaged'] = renamed[remapKeys['region_imaged']]
+                    renamed['region_imaged'] = study + "_" + renamed['region_imaged']
+                    newDicts.append(renamed)
+                else:
+                    print(f"Error Processing Line: {lines}")
+                    print(f"Using the following remap keys: {list(remapKeys.values())}")
+                    confirm = input("Try to process the next line? [y|n]: ")
+                    if confirm.lower() == "y":
+                        continue
+                    else:
+                        return
+        
+        with open(f"csvfiles/{study}_metadata.csv","w",encoding='UTF-8') as file:
+            writer = csv.DictWriter(file,list(newDicts[0]))
+            writer.writeheader()
+            writer.writerows(newDicts)
+        
+        print("Now replacing.")
+        new_file = client.file(fileid).update_contents(f"csvfiles/{study}_metadata.csv")
+        print(f'File "{new_file.name}" uploaded to Box with file ID {new_file.id}')
+        print("Finished!")
+                   
 def process_cell_files(study,selectedfiles):
     print(f"Beginning to process with {len(selectedfiles)} files.")
     newDicts = []
@@ -279,7 +326,7 @@ def process_metadata(study, selectedfiles):
     newDicts = []
     remapKeys = metakeys[study]
 
-    replace = input(f"If existing study files are found in the `csvfiles` directory, should they be used? [y|n]: ")
+    replace = input(f"If existing metadata files are found in the `csvfiles` directory, should they be used? [y|n]: ")
 
     for fileid in selectedfiles:
         filedata = client.file(fileid).get()
@@ -315,7 +362,7 @@ def process_metadata(study, selectedfiles):
                     client.file(fileid).download_to(file)
 
         print("Reformatting file")
-        with open(f"csvfiles/{study}_unprocessed_metadata.csv",mode = 'r',encoding='UTF-8') as file:
+        with open(f"csvfiles/{study}_unprocessed_metadata.csv",mode = 'r',encoding='UTF-8-SIG') as file:
             csvDict = csv.DictReader(file)
             for lines in csvDict:
                 if all(remapKeys[key] in lines for key in ["region_imaged"]):
@@ -325,8 +372,14 @@ def process_metadata(study, selectedfiles):
                             if value.startswith(study):
                                 newLines["region_imaged"] = value
                             else:
-                                newLines["region_imaged"] = value.lower()
+                                newLines["region_imaged"] = value
                                 newLines["region_imaged"] = study + "_" + newLines["region_imaged"]
+                        elif key == remapKeys["donor"]:
+                            if value.startswith(study):
+                                newLines["donor"] = value
+                            else:
+                                newLines["donor"] = value.lower()
+                                newLines["donor"] = study.lower() + "_" + newLines["donor"]
                         else:
                             newLines[key.lower()] = value.lower()
                     newDicts.append(newLines)
@@ -424,6 +477,13 @@ while True:
             process_study(study,"metadata")
     elif choice == "5":
         break
+    # elif choice == "6":
+    #     study = input("What study to process? ")
+    #     if study not in keys:
+    #         print("Could not find a study with that name in the remapping.")
+    #     else:
+    #         print(f"{study} to be processed:\n{keys[study]}")
+    #         process_study(study,"rename")
     else:
         print("Could not process your input!")
 
