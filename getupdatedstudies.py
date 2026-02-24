@@ -19,10 +19,17 @@ records_data = worksheet.get_all_records(expected_headers=["name of x col.","nam
 with open("remapkeys.json","r") as keys:
     current_keys = json.load(keys)
 added = 0
+with_files = 0
 for study in records_data:
     if len(study["Folder Name"]) > 0 and study["Folder Name"] not in current_keys:
         if all(len(study.get(x,"")) > 0 for x in ["name of x col.","name of y col.","name of \"cell type\" col.","name of \"unique region\" col"]):
-            current_keys[study["Folder Name"]] = {"x":study["name of x col."],"y":study["name of y col."],"region_imaged":study["name of \"unique region\" col"],"cell_type":study["name of \"cell type\" col."]}
+            study_dict = {"x":study["name of x col."],"y":study["name of y col."],"region_imaged":study["name of \"unique region\" col"],"cell_type":study["name of \"cell type\" col."]}
+            if len(study["Files to process"]) > 0:
+                study_dict["files"] = [x.strip() for x in study["Files to process"].split(',')]
+                with_files += 1
+            if len(study["Excel Sheet"]) > 0:
+                study_dict["excel"] = study["Excel Sheet"].strip()
+            current_keys[study["Folder Name"]] = study_dict
             added += 1
         else:
             print(f"Tried to add {study['Folder Name']} but the required columns are not all filled out")
@@ -30,7 +37,7 @@ for study in records_data:
 with open("remapkeys.json","w") as outfile:
     json.dump(current_keys,outfile)
 
-print(f"Added {added} new study remappings.")
+print(f"Added {added} new study remappings. ({with_files}/{added} with specified files.)")
 print(f"Current Total: {len(current_keys)}")
 
 # found in env file

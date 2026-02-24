@@ -30,10 +30,13 @@ with open("studycelltypes.json",mode = 'r') as file:
 
 def process_study(study, option):
     print("Checking for study in box folder...")
+    preselectedfiles = []
     if option == 'rename':
         items = client.folder("231736074179").get_items()
     else:
         items = client.folder("231737495097").get_items()
+        if option == "cell":
+            preselectedfiles = keys[study].get("files",[])
     folderId = None
     for item in items:
         if (item.type == "folder" and item.name == study):
@@ -50,42 +53,57 @@ def process_study(study, option):
             else:
                 studyitems = client.folder(folderId).get_items()
 
-            studylist = []
-            count = 0
-            for i in studyitems:
-                print(f"{count}: {i.type.capitalize()} | {i.id} | {i.name}")
-                count += 1
-                studylist.append(i)
-            file_cache[folderId] = studylist
-            print("All files in study folder listed above.")
-            fileindex = input("Select file to process [index|u|p|d|q|a]: ")
-            if fileindex.isnumeric():
-                if studylist[int(fileindex)].type == "folder":
-                    folderId = studylist[int(fileindex)].id
-                    continue
-                else:
-                    if studylist[int(fileindex)].id in selectedfiles:
-                        selectedfiles.remove(studylist[int(fileindex)].id)
-                        print(f"Removed {studylist[int(fileindex)].name} with id {studylist[int(fileindex)].id} from processing list.")
-                    else:
-                        selectedfiles.append(studylist[int(fileindex)].id)
-                        print(f"Added {studylist[int(fileindex)].name} with id {studylist[int(fileindex)].id} to processing list.")
-            else:
-                if fileindex.lower() == "u":
-                    folderId = folderinfo.parent.id
-                elif fileindex.lower() == "d":
+            # wip feature
+            if len(preselectedfiles) > 0:
+                print(f'Study has pre-selected files: {preselectedfiles}')
+
+                for i in studyitems:
+                    if i.name in preselectedfiles:
+                        selectedfiles.append(i.id)
+                
+                if len(selectedfiles) > 0:
+                    print(f"Successfully pre-selected {len(selectedfiles)} files from the study")
                     break
-                elif fileindex.lower() == "p":
-                    print(selectedfiles)
-                elif fileindex.lower() == "a":
-                    count = 0
-                    for x in studylist:
-                        if x.type != "folder" and x not in selectedfiles:
-                            selectedfiles.append(x.id)
-                            count += 1
-                    print(f"Added {count} studies to pre processed.")
                 else:
-                    return
+                    print(f"Could not match pre-selected files to box folder. Please manually select the files to process.")
+            else:
+
+                studylist = []
+                count = 0
+                for i in studyitems:
+                    print(f"{count}: {i.type.capitalize()} | {i.id} | {i.name}")
+                    count += 1
+                    studylist.append(i)
+                file_cache[folderId] = studylist
+                print("All files in study folder listed above.")
+                fileindex = input("Select file to process [index|u|p|d|q|a]: ")
+                if fileindex.isnumeric():
+                    if studylist[int(fileindex)].type == "folder":
+                        folderId = studylist[int(fileindex)].id
+                        continue
+                    else:
+                        if studylist[int(fileindex)].id in selectedfiles:
+                            selectedfiles.remove(studylist[int(fileindex)].id)
+                            print(f"Removed {studylist[int(fileindex)].name} with id {studylist[int(fileindex)].id} from processing list.")
+                        else:
+                            selectedfiles.append(studylist[int(fileindex)].id)
+                            print(f"Added {studylist[int(fileindex)].name} with id {studylist[int(fileindex)].id} to processing list.")
+                else:
+                    if fileindex.lower() == "u":
+                        folderId = folderinfo.parent.id
+                    elif fileindex.lower() == "d":
+                        break
+                    elif fileindex.lower() == "p":
+                        print(selectedfiles)
+                    elif fileindex.lower() == "a":
+                        count = 0
+                        for x in studylist:
+                            if x.type != "folder" and x not in selectedfiles:
+                                selectedfiles.append(x.id)
+                                count += 1
+                        print(f"Added {count} studies to pre processed.")
+                    else:
+                        return
 
         if len(selectedfiles) < 1:
             print("Since no files were selected, skipping this study.")
@@ -150,7 +168,14 @@ def process_cell_files(study,selectedfiles):
     newDicts = []
     remapKeys = keys[study]
 
-    choice = input(f"Does each file have a column for unique region {remapKeys['region_imaged']} or should each file be considered a region? [col|file|q]: ")
+    if remapKeys.get("region_imaged","") == "FileName":
+        choice = "file"
+        print("Separating unique region by file.")
+    else:
+        choice = "col"
+        print("Separating unique region by designated column.")
+
+    # choice = input(f"Does each file have a column for unique region {remapKeys['region_imaged']} or should each file be considered a region? [col|file|q]: ")
 
     if choice.lower() == "q":
         return
@@ -169,19 +194,30 @@ def process_cell_files(study,selectedfiles):
                     client.file(fileid).download_to(file)
             
                 sheets = pd.ExcelFile(f"csvfiles/{study}.xlsx").sheet_names
-                count = 0
-                for i in sheets:
-                    print(f"{count}: {i}")
-                    count += 1
+                found = False
+                if remapKeys.get("excel", None):
+                    name = remapKeys["excel"]
+                    if name in sheets:
+                        read_file = pd.read_excel(f"csvfiles/{study}.xlsx",sheet_name = name)
+                        read_file.to_csv(f"csvfiles/{study}.csv", index = None, header = True)
+                        found = True
+                    else:
+                        print(f"Could not find a sheet with the name '{name}', please select manually.")
                 
-                print("All sheets in exel file listed above.")
-                sheetindex = input("Sheet to process [index]: ")
+                if not Found:
+                    count = 0
+                    for i in sheets:
+                        print(f"{count}: {i}")
+                        count += 1
+                    
+                    print("All sheets in exel file listed above.")
+                    sheetindex = input("Sheet to process [index]: ")
 
-                if sheetindex.isnumeric() and int(sheetindex) < len(sheets):
-                    read_file = pd.read_excel(f"csvfiles/{study}.xlsx",sheet_name = sheets[int(sheetindex)])
-                    read_file.to_csv(f"csvfiles/{study}.csv", index = None, header = True)
-                else:
-                    return
+                    if sheetindex.isnumeric() and int(sheetindex) < len(sheets):
+                        read_file = pd.read_excel(f"csvfiles/{study}.xlsx",sheet_name = sheets[int(sheetindex)])
+                        read_file.to_csv(f"csvfiles/{study}.csv", index = None, header = True)
+                    else:
+                        return
         else:
             if replace.lower() == "y" and f"{study}.csv" in os.listdir("csvfiles"):
                 print(f"Existing file `{study}.csv` found")
@@ -204,7 +240,7 @@ def process_cell_files(study,selectedfiles):
                         lines[remapKeys['cell_type']] = str(lines[remapKeys['cell_type']])
                     elif lines[remapKeys['cell_type']] == "NA":
                         lines[remapKeys['cell_type']] = "Undefined"
-                    if all(key == "processed" or key == "region_imaged" or remapKeys[key] in lines for key in ["x","y","region_imaged","cell_type"]) and (lines[remapKeys['cell_type']].strip() in cellremap or lines[remapKeys['cell_type']].strip() in cellremap.values()):
+                    if all(key == "processed" or key == "files" or key == "region_imaged" or key == "excel" or remapKeys[key] in lines for key in ["x","y","region_imaged","cell_type"]) and (lines[remapKeys['cell_type']].strip() in cellremap or lines[remapKeys['cell_type']].strip() in cellremap.values()):
                         newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + filedata.name[:filename.rfind('.')],'cell_type':cellremap[lines[remapKeys['cell_type']].strip()] if lines[remapKeys['cell_type']].strip() in cellremap else lines[remapKeys['cell_type']].strip()})
                     else:
                         if not all(key == "processed" or key == "region_imaged" or remapKeys[key] in lines for key in ["x","y","region_imaged","cell_type"]):
@@ -226,10 +262,10 @@ def process_cell_files(study,selectedfiles):
                                 print("The following cell types above are missing, please edit the dictionary to include these!")
                             return
                 else:
-                    if all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())) and (lines[remapKeys['cell_type']].strip() in cellremap or lines[remapKeys['cell_type']].strip() in cellremap.values()):
+                    if all(key == "processed" or key == "files" or key == "excel" or remapKeys[key] in lines for key in list(remapKeys.keys())) and (lines[remapKeys['cell_type']].strip() in cellremap or lines[remapKeys['cell_type']].strip() in cellremap.values()):
                         newDicts.append({'x':lines[remapKeys['x']],'y' :lines[remapKeys['y']],'region_imaged':study + "_" + lines[remapKeys['region_imaged']],'cell_type':cellremap[lines[remapKeys['cell_type']].strip()] if lines[remapKeys['cell_type']].strip() in cellremap else lines[remapKeys['cell_type']].strip()})
                     else:
-                        if not all(key == "processed" or remapKeys[key] in lines for key in list(remapKeys.keys())):
+                        if not all(key == "processed" or key == "files" or key == "excel" or remapKeys[key] in lines for key in list(remapKeys.keys())):
                             print(f"Error Processing Line: {lines}")
                             print(f"Using the following remap keys: {list(remapKeys.values())}")
                             confirm = input("Try to process the next line? [y|n]: ")
