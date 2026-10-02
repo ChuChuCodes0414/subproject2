@@ -11,7 +11,7 @@ service_account_info = os.getenv("GSHEETS_FILE")
 
 gc = gspread.service_account(filename=service_account_info)
 
-spreadsheet = gc.open_by_url('https://docs.google.com/spreadsheets/d/1wM5CTyLcinqcGejrH928JkVBVUzbhbEyrxYFndh6MnM/edit#gid=0')
+spreadsheet = gc.open_by_url('https://docs.google.com/spreadsheets/d/1XbAfhG-4Huuzg33YPpQzpSPs2bXjMpP-bo5YfWN_Fk0/edit?gid=0#gid=0')
 
 worksheet = spreadsheet.get_worksheet(0)
 records_data = worksheet.get_all_records(expected_headers=["name of x col.","name of y col.","name of \"cell type\" col.","name of \"unique region\" col"])

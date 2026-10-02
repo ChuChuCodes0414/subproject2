@@ -1,1 +1,692 @@
-{"2021_Phillips_NatureCommunications_01": {"region_imaged": "FileName", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "N/A", "processed": false}, "2022_Zhang_NatureMethods": {"region_imaged": "separated by File", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2020_Schurch_Cell_01": {"region_imaged": "Region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "N/A", "processed": false}, "2022_McCaffrey_Nature": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2022_Risom_Cell": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "N/A", "processed": true}, "2018_Keren_Cell": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "N/A", "processed": false}, "2022_Liu_LI": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": true}, "2021_Ferrian_CRM_01": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2021_Ferrian_CRM_02": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2021_Hartmann_NatureBiotechnology_01": {"region_imaged": "point", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2021_Kennedy-Darling_EJoI": {"region_imaged": "sample", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2022_Shekarian_ScienceAdvances": {"region_imaged": "cassette", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2021_Burlingame_PubMed": {"region_imaged": "region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "N/A", "processed": true}, "2023_Hickey_CellReports_01": {"region_imaged": "filename", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2024_Hickey_Unpublished_04": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2024_Muhammad_NatureCommunications_03": {"region_imaged": "Identifier", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2024_Shiao_CancerCell_01": {"region_imaged": "region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "N/A", "processed": true}, "2023_Mayer_ScienceAdvances": {"region_imaged": "Region (also separated by File)", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2023_Greenbaum_Nature_01": {"region_imaged": "Point", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "N/A", "processed": false}, "2023_Hickey_Nature_01": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2024_Roider_NatureCellBiology": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2023_Janesick_NatureCommunications_01": {"region_imaged": "region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2023_Lin_Cell": {"region_imaged": "unique region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2023_Nanostring_website_03": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2022_Moldoveanu_ScienceImmunology_01": {"region_imaged": "Sample_ID", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2022_Wu_CellGenom_01": {"region_imaged": "region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2024_Xu_ScienceAdvances_01": {"region_imaged": "Unique_ROI_ID", "added": true, "tissue": "Tissue", "disease": "Primary_Cancer_Diagnosis", "donor": "PatientNumber", "age": "Age_at_Diagnosis", "sez": "Sex", "processed": false}, "2024_Bandyopadhyay_Cell_01": {"region_imaged": "orig.ident", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2024_Scheuermann_FrontImmunol_01": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2022_Ghose_CommunicationsBiology": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2023_Sorin_Nature": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2023_Karimi_Nature": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2019_Damond_CellMetabolism": {"region_imaged": "imageID", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2024_Harnik_Nature": {"region_imaged": "ROI", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2024_Klughammer_NatureMedicine_02": {"region_imaged": "sample", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2024_Klughammer_NatureMedicine_01": {"region_imaged": "sample", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2024_Seal_ProteomeResearch": {"region_imaged": "imageID", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2024_Li_Nature": {"region_imaged": "tissue", "added": true, "tissue": "tissue", "disease": "stage", "donor": "donor", "age": "N/A", "sez": "sex", "processed": true}, "2025_Pentimalli_CellSystems": {"region_imaged": "section", "added": true, "tissue": "tissue", "disease": "disease", "donor": "N/A", "age": "age", "sez": "sex", "processed": true}, "2024_Strasser_Unpublished_01": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "sample", "age": "age", "sez": "sex", "processed": false}, "2024_Hickey_Unpublished_01": {"region_imaged": "Patient_unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "Patient", "age": "N/A", "sez": "N/A", "processed": false}, "2024_Hickey_Unpublished_02": {"region_imaged": "PatientID_unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "PatientID", "age": "age", "sez": "sex", "processed": false}, "2024_Muhammad_NatureCommunications_01": {"region_imaged": "identifier", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2024_Muhammad_NatureCommunications_02": {"region_imaged": "Region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2023_Canela_NatureCommunications_01": {"region_imaged": "Region (also separated by File)", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2024_Hu_ScienceMethods": {"region_imaged": "Region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "patients", "age": "N/A", "sez": "N/A", "processed": false}, "2020_Jackson_Nature_01": {"region_imaged": "core", "added": true, "tissue": "tissue", "disease": "disease", "donor": "PID", "age": "age", "sez": "sex", "processed": false}, "2023_Nanostring_website_01": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "N/A", "donor": "Run_name", "age": "N/A", "sez": "N/A", "processed": false}, "2023_Nanostring_website_02": {"region_imaged": "fov", "added": true, "tissue": "tissue", "disease": "N/A", "donor": "Run_name", "age": "N/A", "sez": "N/A", "processed": false}, "2023_Weeratunga_NatureCommunications_01": {"region_imaged": "sample_id", "added": true, "tissue": "tissue", "disease": "disease_state", "donor": "sample_name", "age": "age", "sez": "sex", "processed": false}, "2022_Kim_NatureMethods_01": {"region_imaged": "roi", "added": true, "tissue": "tissue", "disease": "Diseased State", "donor": "sample", "age": "Age", "sez": "N/A", "processed": false}, "2022_Kim_NatureMethods_02": {"region_imaged": "roi", "added": true, "tissue": "tissue", "disease": "disease", "donor": "sample", "age": "N/A", "sez": "N/A", "processed": false}, "2022_Kim_NatureMethods_03": {"region_imaged": "roi", "added": true, "tissue": "tissue", "disease": "disease", "donor": "sample", "age": "N/A", "sez": "N/A", "processed": false}, "2024_Monkman_JTranslMed_01": {"region_imaged": "Region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2021_Gouin_NatureCommunications_01": {"region_imaged": "unique_region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "patient", "age": "N/A", "sez": "N/A", "processed": false}, "2022_Blise_npjPrecisionOncology_01": {"region_imaged": "region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2023_Cords_NatureCommunications": {"region_imaged": "ImageInfo", "added": true, "tissue": "tissue", "disease": "disease", "donor": "SampleID", "age": "age", "sez": "sex", "processed": false}, "2024_Radtke_CancerCell_01": {"region_imaged": "sample_id", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2024_Chen_NatureImmunology_01": {"region_imaged": "slide", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "N/A", "processed": false}, "2022_Brbic_NatureMethods": {"region_imaged": "sample_name", "added": true, "tissue": "tissue", "disease": "disease", "donor": "sample_name", "age": "N/A", "sez": "N/A", "processed": false}, "2024_Maliga_JID": {"region_imaged": "ROI", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": true}, "2025_Zheng_ScienceAdvances": {"region_imaged": "core_id", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2024_He_NatureBiotechnology": {"region_imaged": "sample", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2025_Yu_NatureGenetics": {"region_imaged": "region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "age", "sez": "sex", "processed": false}, "2025_Nayar_Nature": {"region_imaged": "Region", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "sex", "processed": false}, "2025_Watson_Nature": {"region_imaged": "sample_id", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "sex", "processed": false}, "2022_Nanostring_website_04": {"region_imaged": "Run_Tissue_name", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "sex", "processed": false}, "2025_Qian_Nature": {"region_imaged": "region_imaged", "added": true, "tissue": "tissue", "disease": "disease", "donor": "donor", "age": "N/A", "sez": "sex", "processed": false}}
+{
+    "2021_Phillips_NatureCommunications_01": {
+        "region_imaged": "FileName",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Zhang_NatureMethods": {
+        "region_imaged": "region_imaged",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2020_Schurch_Cell_01": {
+        "region_imaged": "FileName",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2022_McCaffrey_Nature": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2022_Risom_Cell": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2018_Keren_Cell": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2022_Liu_LI": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2021_Ferrian_CRM_01": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2021_Ferrian_CRM_02": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2021_Hartmann_NatureBiotechnology_01": {
+        "region_imaged": "point",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2021_Kennedy-Darling_EJoI": {
+        "region_imaged": "sample",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Shekarian_ScienceAdvances": {
+        "region_imaged": "cassette",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2021_Burlingame_PubMed": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Strasser_Unpublished_01": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "sample",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Hickey_Unpublished_01": {
+        "region_imaged": "Patient_unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "Patient",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2024_Hickey_Unpublished_02": {
+        "region_imaged": "PatientID_unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "PatientID",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Hickey_CellReports_01": {
+        "region_imaged": "FileName",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Hickey_Unpublished_04": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Muhammad_NatureCommunications_01": {
+        "region_imaged": "identifier",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2024_Muhammad_NatureCommunications_02": {
+        "region_imaged": "Region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2024_Muhammad_NatureCommunications_03": {
+        "region_imaged": "Identifier",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2024_Shiao_CancerCell_01": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Mayer_ScienceAdvances": {
+        "region_imaged": "region_imaged",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Greenbaum_Nature_01": {
+        "region_imaged": "Point",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2023_Hickey_Nature_01": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Roider_NatureCellBiology": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Canela_NatureCommunications_01": {
+        "region_imaged": "Region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2023_Janesick_NatureCommunications_01": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Lin_Cell": {
+        "region_imaged": "region_imaged",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Hu_ScienceMethods": {
+        "region_imaged": "Region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "patients",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2020_Jackson_Nature_01": {
+        "region_imaged": "core",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "PID",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Nanostring_website_01": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "N/A",
+        "donor": "Run_name",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2023_Nanostring_website_02": {
+        "region_imaged": "fov",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "N/A",
+        "donor": "Run_name",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2023_Nanostring_website_03": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Weeratunga_NatureCommunications_01": {
+        "region_imaged": "sample_id",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "sample_name",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2022_Moldoveanu_ScienceImmunology_01": {
+        "region_imaged": "Sample_ID",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2022_Kim_NatureMethods_01": {
+        "region_imaged": "roi",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "Diseased State",
+        "donor": "id",
+        "age": "Age",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Kim_NatureMethods_02": {
+        "region_imaged": "roi",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "sample",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Kim_NatureMethods_03": {
+        "region_imaged": "roi",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "sample",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2024_Monkman_JTranslMed_01": {
+        "region_imaged": "Region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Wu_CellGenom_01": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2021_Gouin_NatureCommunications_01": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "patient",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Blise_npjPrecisionOncology_01": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2024_Xu_ScienceAdvances_01": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "PatientNumber",
+        "age": "N/A",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Cords_NatureCommunications": {
+        "region_imaged": "ImageInfo",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "SampleID",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Bandyopadhyay_Cell_01": {
+        "region_imaged": "orig.ident",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Radtke_CancerCell_01": {
+        "region_imaged": "sample_id",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Scheuermann_FrontImmunol_01": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Chen_NatureImmunology_01": {
+        "region_imaged": "slide",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Brbic_NatureMethods": {
+        "region_imaged": "sample_name",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "sample_name",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2022_Ghose_CommunicationsBiology": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Sorin_Nature": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2023_Karimi_Nature": {
+        "region_imaged": "unique_region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Klughammer_NatureMedicine_01": {
+        "region_imaged": "sample",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Klughammer_NatureMedicine_02": {
+        "region_imaged": "sample",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Seal_ProteomeResearch": {
+        "region_imaged": "imageID",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Harnik_Nature": {
+        "region_imaged": "ROI",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2025_Pentimalli_CellSystems": {
+        "region_imaged": "section",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_Maliga_JID": {
+        "region_imaged": "ROI",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2025_Zheng_ScienceAdvances": {
+        "region_imaged": "core_id",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2024_He_NatureBiotechnology": {
+        "region_imaged": "sample",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2025_Yu_NatureGenetics": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    },
+    "2025_Nayar_Nature": {
+        "region_imaged": "Region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "N/A",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2025_Watson_Nature": {
+        "region_imaged": "sample_id",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "sex",
+        "processed": false
+    },
+    "2022_Nanostring_website_04": {
+        "region_imaged": "Run_Tissue_name",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "sex",
+        "processed": false
+    },
+    "2025_Qian_Nature": {
+        "region_imaged": "region_imaged",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "sex",
+        "processed": false
+    },
+    "2025_Yu_NatureCommunications_01": {
+        "region_imaged": "IMAGE",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2025_Goswami_NatureCommunications_01": {
+        "region_imaged": "sample_label",
+        "added": true,
+        "tissue": "tissue_type",
+        "disease": "disease",
+        "donor": "patient_label",
+        "age": "N/A",
+        "sex": "N/A",
+        "processed": false
+    },
+    "2025_Su_Nature": {
+        "region_imaged": "region",
+        "added": true,
+        "tissue": "tissue",
+        "disease": "disease",
+        "donor": "donor",
+        "age": "age",
+        "sex": "sex",
+        "processed": false
+    }
+}

@@ -23,7 +23,7 @@ added = 0
 for study in records_data:
     if len(study["Folder Name"]) > 0 and study["Folder Name"] not in current_keys:
         if all(len(study.get(x,"")) > 0 for x in ["name of \"unique region\" col","Metadata file added?","name of \"tissue\" column in metadata file?","name of \"disease\" column in metadata file?","name of \"donor\" column in metadata","name of \"age\" column","name of \"sex\" column"]):
-            current_keys[study["Folder Name"]] = {"region_imaged":study["name of \"unique region\" col"],"added":True if study["Metadata file added?"].lower() == "yes" else False,"tissue":study["name of \"tissue\" column in metadata file?"],"disease":study["name of \"disease\" column in metadata file?"],"donor":study["name of \"donor\" column in metadata"],"age":study["name of \"age\" column"],"sez":study["name of \"sex\" column"],"processed":False}
+            current_keys[study["Folder Name"]] = {"region_imaged":study["name of \"unique region\" col"],"added":True if study["Metadata file added?"].lower() == "yes" else False,"tissue":study["name of \"tissue\" column in metadata file?"],"disease":study["name of \"disease\" column in metadata file?"],"donor":study["name of \"donor\" column in metadata"],"age":study["name of \"age\" column"],"sex":study["name of \"sex\" column"],"processed":False}
             added += 1
         else:
             print(f"Tried to add {study['Folder Name']} but the required columns are not all filled out")
