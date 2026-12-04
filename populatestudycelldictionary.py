@@ -12,7 +12,7 @@ service_account_info = os.getenv("GSHEETS_FILE")
 
 gc = gspread.service_account(filename=service_account_info)
 
-spreadsheet = gc.open_by_url('https://docs.google.com/spreadsheets/d/1bTEIlg23v-0CSZs9uZ2wCpuHT9bIFTFd1UM59oyeTHY/edit?gid=0#gid=0')
+spreadsheet = gc.open_by_url('https://docs.google.com/spreadsheets/d/1Y3vTuyPuLWUxQnM5frKNr_ynIIBWHZbgSQx2Wa2vUGM/edit?gid=0#gid=0')
 
 worksheet = spreadsheet.get_worksheet(0)
 celltypemap = worksheet.get_all_records(expected_headers=["Study","Original Cell Type","Renamed Cell Type"])
